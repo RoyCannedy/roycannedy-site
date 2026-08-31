@@ -35,7 +35,8 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2486e1f0a3ee9ee1fc393803a1361cdb.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<meta name="theme-color" content="#06080b">
 
 
 <link rel="stylesheet" href="styles.css">
@@ -57,78 +58,103 @@ ul.task-list li input[type="checkbox"] {
 <!-- ============================ TOP BAR ============================ -->
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="#top">Roy<span>.</span>Cannedy</a>
+    <a class="brand" href="#top"><span class="sq"></span> roy_cannedy</a>
     <nav class="nav">
       <div class="nav-links">
-        <a href="#research">Research</a>
-        <a href="#webdev">Web Dev</a>
-        <a href="#sound">Sound</a>
-        <a href="#projects">Projects</a>
-        <a href="#resume">Resume</a>
+        <a href="#research"><span class="n">01</span>research</a>
+        <a href="#webdev"><span class="n">02</span>web</a>
+        <a href="#sound"><span class="n">03</span>sound</a>
+        <a href="#projects"><span class="n">04</span>projects</a>
+        <a href="#resume"><span class="n">05</span>resume</a>
       </div>
-      <a class="nav-cta" href="mailto:roygcannedy@gmail.com">Get in touch</a>
+      <a class="nav-cta" href="mailto:roygcannedy@gmail.com"><span class="pulse"></span> available</a>
     </nav>
   </div>
 </header>
 
 <!-- ============================ HERO ============================ -->
 <section class="hero" id="top">
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow">Data Science · Baylor University</p>
-      <h1>Turning messy data into <span class="accent">clear, useful</span> solutions.</h1>
-      <p class="hero-lead">
-        I build tools and models in R and Python, research Bayesian networks with
-        beta divergence, ship websites for organizations, and run live sound for
-        large events — taking projects from idea to execution.
-      </p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#resume">View Résumé →</a>
-        <a class="btn btn-ghost" href="https://github.com/RoyCannedy" target="_blank" rel="noopener">GitHub</a>
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div>
+        <p class="marker"><span class="num">//</span> Data Science · Baylor University</p>
+        <h1>Messy data in.<br><span class="grad">Clear answers</span> out.</h1>
+        <p class="hero-lead">
+          I build tools and models in R and Python, research Bayesian networks with
+          beta divergence, ship websites for organizations, and run live sound for
+          large events — taking projects from idea to execution.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resume">View résumé →</a>
+          <a class="btn btn-ghost" href="https://github.com/RoyCannedy" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+        <div class="hero-meta">
+          <span class="chip">R</span>
+          <span class="chip">Python</span>
+          <span class="chip">Bayesian Networks</span>
+          <span class="chip">Quarto</span>
+          <span class="chip">WordPress</span>
+          <span class="chip">Live Audio</span>
+        </div>
       </div>
-      <div class="hero-meta">
-        <span class="chip">R</span>
-        <span class="chip">Python</span>
-        <span class="chip">Bayesian Networks</span>
-        <span class="chip">Quarto</span>
-        <span class="chip">Live Audio</span>
-      </div>
-    </div>
 
-    <div class="portrait-frame">
-      <img src="Roy Cannedy.jpeg" alt="Portrait of Roy Cannedy">
-      <div class="portrait-tag"><span class="dot"></span> Open to work &amp; collaborations</div>
+      <div class="portrait">
+        <div class="portrait-glow"></div>
+        <div class="portrait-img">
+          <img src="Roy Cannedy.jpeg" alt="Portrait of Roy Cannedy">
+          <div class="portrait-tag"><span class="pulse"></span> open to work &amp; collaborations</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============================ ABOUT / STATS ============================ -->
+<!-- ============================ MARQUEE ============================ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>R</span><span>Python</span><span>Bayesian Networks</span><span>Chain Event Graphs</span><span>Beta Divergence</span><span>Quarto</span><span>WordPress</span><span>Data Viz</span><span>Live Sound</span><span>Front of House</span>
+    <span>R</span><span>Python</span><span>Bayesian Networks</span><span>Chain Event Graphs</span><span>Beta Divergence</span><span>Quarto</span><span>WordPress</span><span>Data Viz</span><span>Live Sound</span><span>Front of House</span>
+  </div>
+</div>
+
+<!-- ============================ ABOUT ============================ -->
 <section class="section" id="about">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow">About</p>
+      <p class="marker"><span class="num">00</span> About</p>
       <h2>Research, real projects, and practical problem-solving.</h2>
       <p>
-        My work sits at the intersection of statistics and the real world. I enjoy
-        collaborating across roles — researchers, organizations, and production teams —
-        to create work that is both technically strong and genuinely useful.
+        My work sits where statistics meets the real world. I like collaborating across
+        roles — researchers, organizations, production teams — to build things that are
+        technically solid and actually useful.
       </p>
     </div>
-    <div class="stats reveal">
-      <div class="stat"><div class="n">R &amp; Py</div><div class="l">Modeling &amp; analytics</div></div>
-      <div class="stat"><div class="n">2</div><div class="l">Research posters &amp; repos</div></div>
-      <div class="stat"><div class="n">8+</div><div class="l">Live production venues</div></div>
-      <div class="stat"><div class="n">∞</div><div class="l">Idea → execution</div></div>
+
+    <div class="bento reveal">
+      <div class="card"><div class="n">R</div><div class="l">Custom scoring functions &amp; simulation</div></div>
+      <div class="card"><div class="n">Py</div><div class="l">Analysis, modeling &amp; tooling</div></div>
+      <div class="card"><div class="n">8+</div><div class="l">Live production venues</div></div>
+      <div class="card"><div class="n">2</div><div class="l">Research posters &amp; repos</div></div>
+      <div class="card b-wide">
+        <h3>From theory to something usable</h3>
+        <p>I take statistical ideas and turn them into tools people can actually run — scoring functions, dashboards, and reproducible reports.</p>
+      </div>
+      <div class="card b-wide">
+        <h3>Calm under pressure</h3>
+        <p>Years of live event production taught me logistics, teamwork, and how to deliver when there's no second take.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ============================ RESEARCH ============================ -->
-<section class="section alt" id="research">
+<section class="section" id="research">
   <div class="wrap">
-    <div class="feature reveal">
+    <div class="hr" style="margin-bottom:80px;"></div>
+    <div class="split reveal">
       <div class="prose">
-        <p class="eyebrow">Research</p>
+        <p class="marker"><span class="num">01</span> Research</p>
         <h3>Bayesian networks &amp; beta-divergence scoring</h3>
         <p>
           My research focuses on Bayesian networks, chain event graphs, and alternative
@@ -137,13 +163,17 @@ ul.task-list li input[type="checkbox"] {
           statistical theory into usable tools, alongside faculty mentors.
         </p>
         <div class="linkrow">
-          <a class="pill solid" href="https://github.com/RoyCannedy" target="_blank" rel="noopener">GitHub <span class="arrow">↗</span></a>
-          <a class="pill" href="beta_div_poster.pdf" target="_blank" rel="noopener">Research Poster <span class="arrow">↗</span></a>
+          <a class="pill solid" href="https://github.com/RoyCannedy" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="pill" href="beta_div_poster.pdf" target="_blank" rel="noopener">Full poster ↗</a>
         </div>
       </div>
-      <div class="doc">
-        <div class="doc-bar"><span>beta_div_poster.pdf</span><a href="beta_div_poster.pdf" target="_blank" rel="noopener">Open ↗</a></div>
-        <iframe src="beta_div_poster.pdf#toolbar=0&amp;view=FitH" title="Beta divergence research poster" loading="lazy"></iframe>
+      <div class="window">
+        <div class="window-bar">
+          <i></i><i></i><i></i>
+          <span class="t">beta_div_poster.pdf</span>
+          <a class="go" href="beta_div_poster.pdf" target="_blank" rel="noopener">open ↗</a>
+        </div>
+        <iframe src="beta_div_poster.pdf#toolbar=0&amp;view=FitH" style="height:560px;" title="Beta divergence research poster" loading="lazy"></iframe>
       </div>
     </div>
   </div>
@@ -152,36 +182,55 @@ ul.task-list li input[type="checkbox"] {
 <!-- ============================ WEB DEV ============================ -->
 <section class="section" id="webdev">
   <div class="wrap">
+    <div class="hr" style="margin-bottom:80px;"></div>
     <div class="section-head reveal">
-      <p class="eyebrow">Web Development</p>
-      <h2>Clean, functional sites that are easy to maintain.</h2>
+      <p class="marker"><span class="num">02</span> Web Development</p>
+      <h2>Clean, functional sites that stay easy to maintain.</h2>
       <p>
         I build practical websites and data-driven tools for organizations — primarily in
-        WordPress and Quarto — with a focus on usability, clarity, and looking professional
+        WordPress and Quarto — focused on usability, clarity, and looking professional
         without being fragile to update.
       </p>
     </div>
-    <div class="card reveal">
-      <div class="linkrow">
-        <a class="pill solid" href="https://tlpca.org/" target="_blank" rel="noopener">TLPCA Website <span class="arrow">↗</span></a>
-        <a class="pill" href="mailto:roycannedywebdev@gmail.com">Website / WordPress inquiries <span class="arrow">↗</span></a>
+    <div class="bento reveal">
+      <div class="card b-wide">
+        <h3>TLPCA</h3>
+        <p>Ongoing management and updates of the organization's WordPress site.</p>
+        <div class="linkrow" style="margin-top:20px;">
+          <a class="pill" href="https://tlpca.org/" target="_blank" rel="noopener">Visit site ↗</a>
+        </div>
+      </div>
+      <div class="card b-wide">
+        <h3>Quarto tooling</h3>
+        <p>Data-driven pages, reproducible reports, and interactive project sites — including this one.</p>
+        <div class="linkrow" style="margin-top:20px;">
+          <a class="pill" href="mailto:roycannedywebdev@gmail.com">Hire me ↗</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============================ SOUND ============================ -->
-<section class="section alt" id="sound">
+<section class="section" id="sound">
   <div class="wrap">
+    <div class="hr" style="margin-bottom:80px;"></div>
     <div class="section-head reveal">
-      <p class="eyebrow">Sound Production</p>
+      <div class="eq" aria-hidden="true">
+        <i style="animation-delay:0s"></i><i style="animation-delay:.11s"></i><i style="animation-delay:.22s"></i>
+        <i style="animation-delay:.33s"></i><i style="animation-delay:.44s"></i><i style="animation-delay:.18s"></i>
+        <i style="animation-delay:.29s"></i><i style="animation-delay:.07s"></i><i style="animation-delay:.4s"></i>
+        <i style="animation-delay:.15s"></i><i style="animation-delay:.26s"></i><i style="animation-delay:.37s"></i>
+        <i style="animation-delay:.05s"></i><i style="animation-delay:.31s"></i><i style="animation-delay:.2s"></i>
+      </div>
+      <p class="marker"><span class="num">03</span> Sound Production</p>
       <h2>Live audio for churches, conferences &amp; campus events.</h2>
       <p>
-        I run production end to end — stage setup, live mixing, and teardown. The work has
-        taught me logistics, teamwork, and staying calm under pressure while delivering a
-        high-quality experience.
+        I run production end to end — stage setup, live mixing, and teardown — delivering a
+        high-quality experience when there's no second take.
       </p>
     </div>
+
     <div class="venues reveal">
       <a class="venue" href="https://www.fm72waco.com/" target="_blank" rel="noopener">
         <span><span class="v-name">FM72</span><div class="v-role">Production Intern — Tent Production</div></span><span class="v-go">↗</span>
@@ -208,8 +257,9 @@ ul.task-list li input[type="checkbox"] {
         <span><span class="v-name">Phi Chi — Baylor</span><div class="v-role">Contracted Sound Engineering</div></span>
       </div>
     </div>
+
     <div class="linkrow reveal" style="margin-top:26px;">
-      <a class="pill" href="mailto:roygcannedy@gmail.com">Event &amp; production inquiries <span class="arrow">↗</span></a>
+      <a class="pill" href="mailto:roygcannedy@gmail.com">Event &amp; production inquiries ↗</a>
     </div>
   </div>
 </section>
@@ -217,31 +267,42 @@ ul.task-list li input[type="checkbox"] {
 <!-- ============================ PROJECTS ============================ -->
 <section class="section" id="projects">
   <div class="wrap">
+    <div class="hr" style="margin-bottom:80px;"></div>
     <div class="section-head reveal">
-      <p class="eyebrow">Featured Project</p>
+      <p class="marker"><span class="num">04</span> Featured Project</p>
       <h2>Baylor Faith Survey — a scrollytelling data story.</h2>
       <p>
-        A visual walkthrough of survey data from Baylor students in college ministries —
+        A visual walkthrough of survey data from Baylor students in college ministries,
         surfacing patterns in mentorship, faith struggles, community, and growth.
       </p>
     </div>
-    <div class="embed reveal">
-      <iframe src="balyor_faith_survey.html" title="Baylor Faith Survey scrollytelling project" loading="lazy"></iframe>
+    <div class="window reveal">
+      <div class="window-bar">
+        <i></i><i></i><i></i>
+        <span class="t">baylor_faith_survey.html</span>
+        <a class="go" href="balyor_faith_survey.html" target="_blank" rel="noopener">open ↗</a>
+      </div>
+      <iframe src="balyor_faith_survey.html" style="height:820px;" title="Baylor Faith Survey scrollytelling project" loading="lazy"></iframe>
     </div>
   </div>
 </section>
 
 <!-- ============================ RESUME ============================ -->
-<section class="section alt" id="resume">
+<section class="section" id="resume">
   <div class="wrap">
+    <div class="hr" style="margin-bottom:80px;"></div>
     <div class="section-head reveal">
-      <p class="eyebrow">Résumé</p>
+      <p class="marker"><span class="num">05</span> Résumé</p>
       <h2>The full picture, on one page.</h2>
       <p>Education, experience, and technical skills.</p>
     </div>
-    <div class="doc reveal">
-      <div class="doc-bar"><span>Roy_Cannedy_web.pdf</span><a href="Roy_Cannedy_web.pdf" target="_blank" rel="noopener">Open in new tab ↗</a></div>
-      <iframe src="Roy_Cannedy_web.pdf#toolbar=0&amp;view=FitH" style="height:820px;" title="Roy Cannedy résumé" loading="lazy"></iframe>
+    <div class="window reveal">
+      <div class="window-bar">
+        <i></i><i></i><i></i>
+        <span class="t">Roy_Cannedy_web.pdf</span>
+        <a class="go" href="Roy_Cannedy_web.pdf" target="_blank" rel="noopener">open ↗</a>
+      </div>
+      <iframe src="Roy_Cannedy_web.pdf#toolbar=0&amp;view=FitH" style="height:800px;" title="Roy Cannedy résumé" loading="lazy"></iframe>
     </div>
   </div>
 </section>
@@ -249,40 +310,90 @@ ul.task-list li input[type="checkbox"] {
 <!-- ============================ FOOTER ============================ -->
 <footer class="footer" id="contact">
   <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <p class="eyebrow">Get in touch</p>
-        <h2>Let’s build something worth shipping.</h2>
-      </div>
-      <div>
-        <div class="contact-links">
-          <a class="pill" href="mailto:roygcannedy@gmail.com">Email <span class="arrow">↗</span></a>
-          <a class="pill" href="https://github.com/RoyCannedy" target="_blank" rel="noopener">GitHub <span class="arrow">↗</span></a>
-          <a class="pill" href="Roy_Cannedy_web.pdf" target="_blank" rel="noopener">Résumé <span class="arrow">↗</span></a>
-        </div>
-      </div>
+    <p class="marker"><span class="num">//</span> Get in touch</p>
+    <h2>Let's build something <span class="grad">worth shipping.</span></h2>
+    <div class="linkrow">
+      <a class="pill solid" href="mailto:roygcannedy@gmail.com">roygcannedy@gmail.com ↗</a>
+      <a class="pill" href="https://github.com/RoyCannedy" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="pill" href="Roy_Cannedy_web.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+      <a class="pill" href="mailto:roycannedywebdev@gmail.com">Web dev inquiries ↗</a>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Roy Cannedy · Waco, TX</span>
+      <span>© 2026 Roy Cannedy — Waco, TX</span>
       <span>Built with <a href="https://quarto.org" target="_blank" rel="noopener">Quarto</a></span>
     </div>
   </div>
 </footer>
 
 <script>
-  (function () {
-    var els = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window)) {
-      els.forEach(function (e) { e.classList.add('in'); });
-      return;
-    }
+(function () {
+  /* ---------- scroll reveal ---------- */
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (e) { e.classList.add('in'); });
+  } else {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
     els.forEach(function (e) { io.observe(e); });
-  })();
+  }
+
+  /* ---------- hero: drifting Bayesian-network graph ---------- */
+  var cv = document.getElementById('net');
+  if (!cv || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ctx = cv.getContext('2d'), nodes = [], raf, w = 0, h = 0;
+
+  function size() {
+    var r = cv.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = r.width; h = r.height;
+    cv.width = w * dpr; cv.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var count = Math.max(16, Math.min(46, Math.round(w / 34)));
+    nodes = [];
+    for (var i = 0; i < count; i++) {
+      nodes.push({
+        x: Math.random() * w, y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.24, vy: (Math.random() - 0.5) * 0.24,
+        r: Math.random() * 1.7 + 1.1
+      });
+    }
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i];
+      n.x += n.vx; n.y += n.vy;
+      if (n.x < 0 || n.x > w) n.vx *= -1;
+      if (n.y < 0 || n.y > h) n.vy *= -1;
+    }
+    for (var a = 0; a < nodes.length; a++) {
+      for (var b = a + 1; b < nodes.length; b++) {
+        var dx = nodes[a].x - nodes[b].x, dy = nodes[a].y - nodes[b].y;
+        var d = Math.sqrt(dx * dx + dy * dy);
+        if (d < 132) {
+          ctx.strokeStyle = 'rgba(184,255,53,' + (0.15 * (1 - d / 132)).toFixed(3) + ')';
+          ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.moveTo(nodes[a].x, nodes[a].y); ctx.lineTo(nodes[b].x, nodes[b].y); ctx.stroke();
+        }
+      }
+    }
+    for (var k = 0; k < nodes.length; k++) {
+      ctx.fillStyle = 'rgba(184,255,53,.42)';
+      ctx.beginPath(); ctx.arc(nodes[k].x, nodes[k].y, nodes[k].r, 0, Math.PI * 2); ctx.fill();
+    }
+    raf = requestAnimationFrame(draw);
+  }
+
+  size(); draw();
+  var t;
+  window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(size, 180); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { cancelAnimationFrame(raf); } else { raf = requestAnimationFrame(draw); }
+  });
+})();
 </script>
 
 
