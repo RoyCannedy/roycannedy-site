@@ -1,18 +1,25 @@
 project:
   type: website
+  output-dir: _site
 
 website:
-  title: "RoyCannedy"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
+  title: "Roy Cannedy"
+  description: "Roy Cannedy — Data Science student at Baylor. Research, web development, analytics, and live sound production."
+  favicon: favicon.svg
+  open-graph: true
+  twitter-card: true
 
 format:
   html:
-    theme: cosmo
+    theme: none
     css: styles.css
-    toc: true
+    toc: false
+    page-layout: custom
+    anchor-sections: false
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 
 editor: visual
-
