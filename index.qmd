@@ -45,6 +45,7 @@ pagetitle: "Roy Cannedy — Data Science · Baylor"
           <span class="chip">Bayesian Networks</span>
           <span class="chip">Quarto</span>
           <span class="chip">WordPress</span>
+          <span class="chip">Subsplash</span>
           <span class="chip">Live Audio</span>
         </div>
       </div>
@@ -63,8 +64,8 @@ pagetitle: "Roy Cannedy — Data Science · Baylor"
 <!-- ============================ MARQUEE ============================ -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>R</span><span>Python</span><span>Bayesian Networks</span><span>Chain Event Graphs</span><span>Beta Divergence</span><span>Quarto</span><span>WordPress</span><span>Data Viz</span><span>Live Sound</span><span>Front of House</span>
-    <span>R</span><span>Python</span><span>Bayesian Networks</span><span>Chain Event Graphs</span><span>Beta Divergence</span><span>Quarto</span><span>WordPress</span><span>Data Viz</span><span>Live Sound</span><span>Front of House</span>
+    <span>R</span><span>Python</span><span>Bayesian Networks</span><span>Chain Event Graphs</span><span>Beta Divergence</span><span>Quarto</span><span>WordPress</span><span>Subsplash</span><span>Data Viz</span><span>Live Sound</span><span>Front of House</span>
+    <span>R</span><span>Python</span><span>Bayesian Networks</span><span>Chain Event Graphs</span><span>Beta Divergence</span><span>Quarto</span><span>WordPress</span><span>Subsplash</span><span>Data Viz</span><span>Live Sound</span><span>Front of House</span>
   </div>
 </div>
 
@@ -137,22 +138,36 @@ pagetitle: "Roy Cannedy — Data Science · Baylor"
       <p class="marker"><span class="num">02</span> Web Development</p>
       <h2>Clean, functional sites that stay easy to maintain.</h2>
       <p>
-        I build practical websites and data-driven tools for organizations — primarily in
-        WordPress and Quarto — focused on usability, clarity, and looking professional
-        without being fragile to update.
+        I build practical websites and data-driven tools for organizations — in WordPress,
+        Subsplash, and Quarto — focused on usability, clarity, and handing teams something
+        they can actually maintain themselves.
       </p>
     </div>
     <div class="bento reveal">
       <div class="card b-wide">
+        <span class="tag">Subsplash</span>
+        <h3>Vertical Ministries</h3>
+        <p>
+          Full site rebuild for a student-led college ministry in Waco — restructured the
+          navigation, page architecture, and content system on Subsplash so the team can keep
+          events, media, and weekly info current without touching code.
+        </p>
+        <div class="linkrow" style="margin-top:20px;">
+          <a class="pill solid" href="https://www.verticalministries.net/" target="_blank" rel="noopener">Visit site ↗</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="tag">WordPress</span>
         <h3>TLPCA</h3>
         <p>Ongoing management and updates of the organization's WordPress site.</p>
         <div class="linkrow" style="margin-top:20px;">
-          <a class="pill" href="https://tlpca.org/" target="_blank" rel="noopener">Visit site ↗</a>
+          <a class="pill" href="https://tlpca.org/" target="_blank" rel="noopener">Visit ↗</a>
         </div>
       </div>
-      <div class="card b-wide">
+      <div class="card">
+        <span class="tag">Quarto</span>
         <h3>Quarto tooling</h3>
-        <p>Data-driven pages, reproducible reports, and interactive project sites — including this one.</p>
+        <p>Data-driven pages, reproducible reports, and project sites — including this one.</p>
         <div class="linkrow" style="margin-top:20px;">
           <a class="pill" href="mailto:roycannedywebdev@gmail.com">Hire me ↗</a>
         </div>
