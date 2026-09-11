@@ -1,0 +1,153 @@
+---
+title: "Résumé"
+pagetitle: "Résumé | Roy Cannedy"
+description: "Education, experience, projects, and technical skills — Roy Cannedy, B.S. Data Science, Baylor University."
+format: html
+---
+
+```{=html}
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
+      <div class="res-hero">
+        <div>
+          <span class="eyebrow reveal">Résumé</span>
+          <h1 class="display reveal">Data science, <em>on paper</em>.</h1>
+          <p class="lede reveal reveal-d1">B.S. Data Science at Baylor University, graduating May 2027. Statistical model selection research, technical production leadership, and a working knowledge of what it takes to ship something someone else has to maintain.</p>
+          <div class="hero-ctas reveal reveal-d2" style="margin-top:28px">
+            <a class="btn btn-primary" href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener">Download PDF</a>
+            <a class="btn btn-ghost" href="mailto:roygcannedy@gmail.com">Email me</a>
+          </div>
+        </div>
+        <figure class="resume-mini reveal reveal-d1">
+          <a href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener" aria-label="Open the résumé PDF">
+            <div class="sheet" aria-hidden="true">
+              <i class="t"></i><i class="s"></i><i class="m"></i>
+              <i class="h"></i><i class="s"></i><i class="m"></i><i class="s"></i>
+              <i class="h"></i><i class="s"></i><i class="m"></i><i class="s"></i><i class="m"></i>
+              <i class="h"></i><i class="s"></i><i class="m"></i>
+            </div>
+          </a>
+          <figcaption>One page, PDF</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="season-h reveal"><h2>Education</h2></div>
+      <div class="res-entry reveal">
+        <div class="res-when">May 2027 (expected)</div>
+        <div class="res-body">
+          <h3 class="h3">B.S. Data Science</h3>
+          <span class="org">Baylor University — Waco, TX · Minor in Business · GPA 3.66</span>
+          <ul>
+            <li>Coursework in probability and statistics, linear algebra, algorithms and data structures, databases, machine learning, data visualization, and cloud computing.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="season-h reveal"><h2>Experience</h2></div>
+      <div class="tl">
+
+        <div class="tl-item res-entry">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="res-when">June 2025 — Present</div>
+          <div class="res-body">
+            <h3 class="h3">Undergraduate Researcher</h3>
+            <span class="org">Baylor University — Waco, TX</span>
+            <ul>
+              <li>Conducting undergraduate research under the URSA Research Grant, focused on statistical model selection and algorithm development for Bayesian networks.</li>
+              <li>Building and testing custom R functions to support new scoring approaches, contributing to an open-source package in preparation for CRAN submission.</li>
+              <li>Mentoring peers through coding challenges and project development.</li>
+              <li>Strengthening statistical programming, version control, and reproducible workflows while communicating technical findings to academic and non-technical audiences.</li>
+              <li>Next: a poster for Baylor's Faculty Research Day and a manuscript drafted for R Journal submission.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item res-entry">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="res-when">January 2025 — Present</div>
+          <div class="res-body">
+            <h3 class="h3">Production Team Lead</h3>
+            <span class="org">Vertical Ministries — Waco, TX</span>
+            <ul>
+              <li>Coordinating logistics for the largest on-campus ministry at Baylor, supporting weekly events with over 500 attendees.</li>
+              <li>Leading a team of 10 volunteers, training new members, and keeping Monday night operations running.</li>
+              <li>Collaborating with and mentoring team members through hands-on technical guidance in a team-oriented environment.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item res-entry">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="res-when">January 2025 — Present</div>
+          <div class="res-body">
+            <h3 class="h3">Sound Engineer Intern</h3>
+            <span class="org">Harris Creek Church — Waco, TX</span>
+            <ul>
+              <li>Running sound for college, youth, and young adult ministries, holding audio quality in live environments.</li>
+              <li>Assisting with setup and troubleshooting for special events, learning from seasoned professionals in church production.</li>
+              <li>Working closely with staff, volunteers, and ministry leaders across every event.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-rail" aria-hidden="true"><div class="tl-track"></div><div class="tl-progress"></div></div>
+      </div>
+
+      <div class="season-h reveal"><h2>Projects</h2></div>
+      <div class="res-entry reveal">
+        <div class="res-when">June 2025 — Present</div>
+        <div class="res-body">
+          <h3 class="h3">Beta-Divergence Model Selection Research</h3>
+          <span class="org">Baylor University — Waco, TX</span>
+          <ul>
+            <li>Investigating beta-divergence as an alternative scoring method for Bayesian networks and chain event graphs, beyond the standard KL-divergence approach.</li>
+            <li>Designing custom R functions to implement beta-divergence scoring inside the bnlearn framework, validated against healthcare and radicalization datasets.</li>
+            <li>Running simulation sweeps across β values to measure structural sensitivity, documenting directionality shifts and model robustness.</li>
+            <li>Presenting findings through data visualization for faculty review, showing where beta-divergence holds up on sparse or imbalanced data.</li>
+          </ul>
+          <p style="margin-top:18px"><a class="btn btn-ghost" href="research.html">Read more about the research</a></p>
+        </div>
+      </div>
+
+      <div class="season-h reveal"><h2>Technical skills</h2></div>
+      <div class="skill-cols reveal">
+        <div class="skill-col">
+          <h3>Programming</h3>
+          <ul>
+            <li>Python</li><li>R</li><li>C++</li><li>SQL</li><li>HTML</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h3>Tools &amp; frameworks</h3>
+          <ul>
+            <li>Git and GitHub</li><li>bnlearn (open source)</li><li>Tidyverse</li>
+            <li>NumPy, pandas, scikit-learn</li><li>RMarkdown, Quarto, Jupyter</li><li>Shiny</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h3>Methods</h3>
+          <ul>
+            <li>Model selection</li><li>Supervised learning</li><li>Neural networks</li>
+            <li>Bayesian networks</li><li>Simulation and statistical inference</li>
+            <li>Data visualization and reproducible workflows</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="doc reveal" style="margin-top:56px">
+        <div class="doc-label">
+          <span>The one-page version</span>
+          <a href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </div>
+        <iframe src="assets/roy-cannedy-resume.pdf#toolbar=0&amp;view=FitH" style="height:860px" title="Roy Cannedy résumé" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+```

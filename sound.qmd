@@ -1,0 +1,68 @@
+---
+title: "Sound Production"
+pagetitle: "Sound Production | Roy Cannedy"
+description: "Live audio engineering for churches, conferences, and campus events across Waco, Texas."
+format: html
+---
+
+```{=html}
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
+      <span class="eyebrow reveal">Sound Production</span>
+      <h1 class="display reveal">Front of house, <em>load-in to load-out</em>.</h1>
+      <p class="lede reveal reveal-d1">Stage setup, live mixing, and teardown for churches, conferences, and campus events across Waco. DI boxes, XLR runs, consoles, monitors, and the part nobody sees — having it all working before doors.</p>
+      <div class="hero-ctas reveal reveal-d2" style="margin-top:28px">
+        <a class="btn btn-primary" href="mailto:roygcannedy@gmail.com">Email me about event production</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:24px">
+    <div class="wrap">
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <h2 class="h2">Leading the room</h2>
+          <p>At Vertical Ministries I lead the production team — coordinating logistics for the largest on-campus ministry at Baylor, supporting weekly events with over 500 attendees, and running a team of 10 volunteers. That means technical setup and teardown for worship every Monday night, training new members, and making sure the handoff between people works as well as the gear does.</p>
+          <div class="skills-tags">
+            <span>Live mixing</span><span>Console operation</span><span>Stage setup</span>
+            <span>Monitors</span><span>Signal flow</span><span>Team training</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <h2 class="h2">Where I've mixed</h2>
+        </div>
+        <ul class="credits" style="margin-top:26px">
+          <li class="reveal"><span class="c-name"><a href="https://www.fm72waco.com/" target="_blank" rel="noopener">FM72</a></span><span class="c-role">Production Intern</span></li>
+          <li class="reveal"><span class="c-name"><a href="https://www.verticalministries.net/" target="_blank" rel="noopener">Vertical Ministries</a></span><span class="c-role">Production Team Lead</span></li>
+          <li class="reveal"><span class="c-name"><a href="https://harriscreek.org/" target="_blank" rel="noopener">Harris Creek Church</a></span><span class="c-role">Sound Engineer Intern</span></li>
+          <li class="reveal"><span class="c-name"><a href="https://www.harriscreek.org/youth" target="_blank" rel="noopener">Waco Weekender</a></span><span class="c-role">Sound Engineering</span></li>
+          <li class="reveal"><span class="c-name"><a href="https://www.kamplove.org/kamps/baylor-university" target="_blank" rel="noopener">Baylor Kamp Love</a></span><span class="c-role">Sound Engineering</span></li>
+          <li class="reveal"><span class="c-name"><a href="https://www.pathwaywaco.com/" target="_blank" rel="noopener">Pathway Waco</a></span><span class="c-role">Sound Engineering</span></li>
+          <li class="reveal"><span class="c-name"><a href="https://firstwaco.com/" target="_blank" rel="noopener">First Methodist Waco</a></span><span class="c-role">DNOW Event Sound</span></li>
+          <li class="reveal"><span class="c-name">Phi Chi — Baylor</span><span class="c-role">Sound Engineering</span></li>
+        </ul>
+      </div>
+
+      <div class="page-contact" style="padding-top:40px">
+        <div class="pc-grid reveal">
+          <div>
+            <span class="label">Book an event</span>
+            <a href="mailto:roygcannedy@gmail.com">roygcannedy@gmail.com</a>
+          </div>
+          <div>
+            <span class="label">Elsewhere</span>
+            <a href="https://www.linkedin.com/in/roy-cannedy" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+```

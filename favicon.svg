@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#16191d"/>
-  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central"
-        font-family="Inter, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#ffffff">R</text>
+  <rect width="64" height="64" rx="12" fill="#0e1116"/>
+  <text x="50%" y="52%" text-anchor="middle" dominant-baseline="central"
+        font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic"
+        font-weight="700" fill="#8ab4f8">R</text>
 </svg>

@@ -1,0 +1,63 @@
+---
+title: "Projects"
+pagetitle: "Projects | Roy Cannedy"
+description: "The Baylor Faith Survey — an interactive scrollytelling walkthrough of survey data from Baylor students in college ministries."
+format: html
+---
+
+```{=html}
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
+      <span class="eyebrow reveal">Projects</span>
+      <h1 class="display reveal">Survey data, <em>told as a story</em>.</h1>
+      <p class="lede reveal reveal-d1">A table of survey responses tells you almost nothing at a glance. The Baylor Faith Survey walks you through the same data one finding at a time, so the patterns land before the numbers do.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:24px">
+    <div class="wrap">
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <h2 class="h2">Baylor Faith Survey</h2>
+          <p><strong>With Elijah Kelley.</strong> A scrollytelling walkthrough of survey responses from Baylor students involved in college ministries — showing patterns in mentorship, faith struggles, community, and growth. Each section pairs one question with the chart that answers it, so the reader moves through the findings in the order that makes them make sense.</p>
+          <div class="skills-tags">
+            <span>R</span><span>Quarto</span><span>Data visualization</span><span>Scrollytelling</span><span>Survey analysis</span>
+          </div>
+        </div>
+        <div class="doc">
+          <div class="doc-label">
+            <span>Interactive — best viewed full screen</span>
+            <a href="assets/baylor-faith-survey.html" target="_blank" rel="noopener">Open full screen</a>
+          </div>
+          <iframe src="assets/baylor-faith-survey.html" style="height:680px" title="Baylor Faith Survey" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <h2 class="h2">Beta-divergence model selection</h2>
+          <p>The research project — custom R scoring functions for Bayesian networks, simulation sweeps across β, and an open-source contribution headed for CRAN. It has its own page.</p>
+          <p style="margin-top:22px"><a class="btn btn-ghost" href="research.html">Read about the research</a></p>
+        </div>
+      </div>
+
+      <div class="page-contact" style="padding-top:40px">
+        <div class="pc-grid reveal">
+          <div>
+            <span class="label">More code</span>
+            <a href="https://github.com/RoyCannedy" target="_blank" rel="noopener">github.com/RoyCannedy</a>
+          </div>
+          <div>
+            <span class="label">Get in touch</span>
+            <a href="mailto:roygcannedy@gmail.com">roygcannedy@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+```

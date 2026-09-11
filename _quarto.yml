@@ -1,6 +1,11 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - fonts/
+    - js/
+    - assets/
+    - favicon.svg
 
 website:
   title: "Roy Cannedy"
@@ -13,14 +18,19 @@ format:
   html:
     theme: none
     css: styles.css
+    # each page sets its own full pagetitle; don't append the site title again
+    title-prefix: ""
     toc: false
     page-layout: custom
     anchor-sections: false
     include-in-header:
       - text: |
-          <link rel="preconnect" href="https://fonts.googleapis.com">
-          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650&display=swap" rel="stylesheet">
-          <meta name="theme-color" content="#101214">
+          <meta name="theme-color" content="#0e1116">
+          <link rel="preload" href="fonts/fraunces-700-italic.woff2" as="font" type="font/woff2" crossorigin>
+          <link rel="preload" href="fonts/satoshi-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    include-before-body:
+      - _includes/nav.html
+    include-after-body:
+      - _includes/footer.html
 
 editor: visual

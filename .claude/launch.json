@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "roycannedy-site",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4187",
+        "--directory",
+        "/Users/roycannedy/Downloads/roycannedy-site/_site"
+      ],
+      "port": 4187
+    }
+  ]
+}
