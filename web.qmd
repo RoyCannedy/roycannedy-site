@@ -10,7 +10,7 @@ format: html
   <section class="page-hero">
     <div class="wrap">
       <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
-      <span class="eyebrow reveal">Web Development</span>
+      <span class="eyebrow reveal">Contract Web Development</span>
       <h1 class="display reveal">Sites a team can <em>actually run</em>.</h1>
       <p class="lede reveal reveal-d1">Most organizations don't need a bespoke stack. They need clear navigation, a content system someone non-technical can update on a Tuesday, and a handoff that doesn't leave them stranded. That's what I build.</p>
       <div class="hero-ctas reveal reveal-d2" style="margin-top:28px">
@@ -26,9 +26,10 @@ format: html
         <div class="case-copy">
           <span class="eyebrow">Subsplash</span>
           <h2 class="h2">Vertical Ministries</h2>
-          <p>A full site rebuild for the largest student-led college ministry at Baylor: navigation, page structure, and the content system behind it. The rebuild covered how someone new finds a Monday night, how leadership is introduced, and how the team keeps everything current without me.</p>
+          <p>A full site rebuild for the largest student-led college ministry at Baylor, on contract since 2025. I implemented the brand kit as reusable CSS design tokens across the homepage, about, giving, and connect pages, so the look stays consistent wherever the team adds to it.</p>
+          <p>The mission statement gets its own scroll-driven section: the full statement lights from dark to warm gold as you scroll it, built in custom CSS with Roc Grotesk.</p>
           <div class="skills-tags">
-            <span>Subsplash</span><span>Information architecture</span><span>Content system</span><span>Handoff docs</span>
+            <span>Subsplash</span><span>CSS design tokens</span><span>Scroll-driven CSS</span><span>Brand kit</span>
           </div>
           <p style="margin-top:22px"><a class="btn btn-ghost" href="https://www.verticalministries.net/" target="_blank" rel="noopener">Visit the site</a></p>
         </div>

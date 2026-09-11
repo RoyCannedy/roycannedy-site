@@ -169,8 +169,9 @@ section { padding:96px 0; }
 .tile-lg { grid-column:span 7; min-height:400px; }
 .tile-md { grid-column:span 5; min-height:400px; }
 .tile-sm { grid-column:span 6; }
+.tile-4  { grid-column:span 4; }
 @media (max-width:900px) {
-  .tile-lg, .tile-md, .tile-sm { grid-column:span 12; min-height:300px; }
+  .tile-lg, .tile-md, .tile-sm, .tile-4 { grid-column:span 12; min-height:300px; }
 }
 
 /* tiles carry generated artwork rather than photographs */

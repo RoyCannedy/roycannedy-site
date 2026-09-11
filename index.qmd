@@ -1,7 +1,7 @@
 ---
 title: "Roy Cannedy"
 pagetitle: "Roy Cannedy | Data Science at Baylor"
-description: "Data Science student at Baylor University. Bayesian network research, websites for organizations, and live sound production."
+description: "Data Science candidate at Baylor University. Machine learning and data tools at Brado AI, Bayesian network research, websites for organizations, and live sound production."
 format: html
 ---
 
@@ -17,8 +17,8 @@ format: html
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <h1 class="display reveal">Data science, from <br class="hero-br">raw data to <span class="sr-only">an answer.</span><span class="type-wrap" aria-hidden="true"><span id="typed" class="em-word" data-words="an answer|an R package|a poster|a live mix">an answer</span>.<span class="caret"></span></span></h1>
-        <p class="lede reveal reveal-d1">I'm Roy Cannedy, a Baylor Data Science undergraduate researching Bayesian networks under a URSA grant. I build statistical tooling in R and Python, websites organizations can maintain themselves, and I run live sound for rooms of 500.</p>
+        <h1 class="display reveal">Data science, from <br class="hero-br">raw data to <span class="sr-only">production.</span><span class="type-wrap" aria-hidden="true"><span id="typed" class="em-word" data-words="production|a routing model|an R package|a live mix">production</span>.<span class="caret"></span></span></h1>
+        <p class="lede reveal reveal-d1">I'm Roy Cannedy, a Data Science candidate at Baylor. I build and ship machine learning systems and data tools at Brado AI, a healthcare technology company. Before that I ran a URSA-funded research project on model selection for Bayesian networks. I also build websites for organizations and run live sound.</p>
         <div class="hero-ctas reveal reveal-d2">
           <a class="btn btn-primary" href="index.html#work">See the work</a>
           <a class="btn btn-ghost" href="resume.html">Résumé</a>
@@ -33,7 +33,7 @@ format: html
   <section id="about">
     <div class="wrap">
       <h2 class="h2 reveal">Analytical underneath,<br>hands-on in the room.</h2>
-      <p class="lede reveal reveal-d1">I work on statistical model selection, building custom scoring functions for Bayesian networks in R and headed for an open-source package. The same instinct shows up away from the terminal: I lead the production team for the largest on-campus ministry at Baylor and run front of house for churches and conferences across Waco. I graduate from Baylor in May 2027 with a B.S. in Data Science.</p>
+      <p class="lede reveal reveal-d1">At Brado AI I work on provider classification and routing: logistic regression and random forests over real claims data, shipped as production lookup files rather than left in a notebook. The same instinct shows up away from the terminal. I led the production team for the largest on-campus ministry at Baylor, and I still run front of house for churches and conferences across Waco. I graduate from Baylor in May 2027 with a B.S. in Data Science.</p>
     </div>
   </section>
 
@@ -41,39 +41,71 @@ format: html
     <div class="wrap">
       <div class="projects-head">
         <span class="eyebrow reveal">What I do</span>
-        <h2 class="h2 reveal">Four things, one habit</h2>
+        <h2 class="h2 reveal">Five things, one habit</h2>
         <p class="reveal reveal-d1">Take the thing apart, find out what it's actually doing, then build something that holds up.</p>
       </div>
       <div class="bento">
 
-        <a class="tile tile-lg reveal" href="research.html">
+        <a class="tile tile-lg reveal" href="brado.html">
           <div class="tile-art" aria-hidden="true">
             <svg viewBox="0 0 560 400" preserveAspectRatio="xMidYMid slice" fill="none">
+              <g stroke="#8ab4f8" stroke-opacity=".34" stroke-width="1.6">
+                <path d="M124 200 L268 108"/><path d="M124 200 L268 168"/>
+                <path d="M124 200 L268 228"/><path d="M124 200 L268 288"/>
+                <path d="M292 108 L430 92"/><path d="M292 168 L430 152"/>
+                <path d="M292 228 L430 212"/><path d="M292 288 L430 272"/>
+              </g>
+              <rect x="94" y="180" width="40" height="40" rx="10" fill="#0e1116" stroke="#8ab4f8" stroke-opacity=".6" stroke-width="1.8"/>
+              <g fill="#0e1116" stroke="#8ab4f8" stroke-opacity=".55" stroke-width="1.7">
+                <rect x="268" y="92" width="26" height="32" rx="7"/>
+                <rect x="268" y="152" width="26" height="32" rx="7"/>
+                <rect x="268" y="212" width="26" height="32" rx="7"/>
+                <rect x="268" y="272" width="26" height="32" rx="7"/>
+              </g>
+              <g fill="#8ab4f8">
+                <rect x="430" y="84" width="86" height="16" rx="8" fill-opacity=".5"/>
+                <rect x="430" y="144" width="66" height="16" rx="8" fill-opacity=".36"/>
+                <rect x="430" y="204" width="48" height="16" rx="8" fill-opacity=".26"/>
+                <rect x="430" y="264" width="32" height="16" rx="8" fill-opacity=".18"/>
+              </g>
+            </svg>
+          </div>
+          <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div class="tile-body">
+            <h3 class="h3">Machine Learning at Brado AI</h3>
+            <p>Provider classification and routing over real claims data, plus a financial reporting tool and a pricing app on Azure. Shipped, not prototyped.</p>
+            <div class="tile-tags"><span>Python</span><span>scikit-learn</span><span>Azure</span></div>
+          </div>
+        </a>
+
+        <a class="tile tile-md reveal reveal-d1" href="research.html">
+          <div class="tile-art" aria-hidden="true">
+            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" fill="none">
               <g stroke="#8ab4f8" stroke-opacity=".38" stroke-width="1.6">
-                <path d="M150 96 L260 176"/><path d="M150 96 L96 214"/><path d="M370 78 L262 172"/>
-                <path d="M370 78 L444 178"/><path d="M260 180 L184 286"/><path d="M262 180 L336 282"/>
-                <path d="M96 220 L180 288"/><path d="M444 184 L344 282"/><path d="M186 292 L330 292"/>
+                <path d="M118 96 L200 176"/><path d="M118 96 L74 214"/><path d="M290 78 L206 172"/>
+                <path d="M290 78 L336 178"/><path d="M200 180 L146 286"/><path d="M202 180 L258 282"/>
+                <path d="M74 220 L142 288"/><path d="M336 184 L266 282"/>
               </g>
               <g fill="#0e1116" stroke="#8ab4f8" stroke-opacity=".62" stroke-width="1.8">
-                <circle cx="150" cy="90" r="15"/><circle cx="370" cy="72" r="15"/>
-                <circle cx="261" cy="176" r="17"/><circle cx="92" cy="217" r="13"/>
-                <circle cx="448" cy="181" r="13"/><circle cx="182" cy="290" r="15"/>
-                <circle cx="339" cy="288" r="15"/>
+                <circle cx="118" cy="90" r="15"/><circle cx="290" cy="72" r="15"/>
+                <circle cx="201" cy="176" r="17"/><circle cx="70" cy="217" r="13"/>
+                <circle cx="340" cy="181" r="13"/><circle cx="144" cy="290" r="15"/>
+                <circle cx="261" cy="288" r="15"/>
               </g>
               <g fill="#8ab4f8" fill-opacity=".55">
-                <circle cx="261" cy="176" r="5"/><circle cx="150" cy="90" r="4"/><circle cx="370" cy="72" r="4"/>
+                <circle cx="201" cy="176" r="5"/><circle cx="118" cy="90" r="4"/><circle cx="290" cy="72" r="4"/>
               </g>
             </svg>
           </div>
           <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="tile-body">
             <h3 class="h3">Research</h3>
-            <p>Beta-divergence scoring for Bayesian networks and chain event graphs. Custom R functions, simulation sweeps, and an open-source package headed for CRAN.</p>
-            <div class="tile-tags"><span>R</span><span>bnlearn</span><span>URSA Grant</span></div>
+            <p>Beta-divergence scoring for Bayesian networks and chain event graphs, funded by a URSA grant and packaged for CRAN.</p>
+            <div class="tile-tags"><span>R</span><span>bnlearn</span></div>
           </div>
         </a>
 
-        <a class="tile tile-md reveal reveal-d1" href="web.html">
+        <a class="tile tile-4 reveal" href="web.html">
           <div class="tile-art" aria-hidden="true">
             <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" fill="none">
               <g stroke="#8ab4f8" stroke-opacity=".34" stroke-width="1.6">
@@ -97,61 +129,58 @@ format: html
           <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="tile-body">
             <h3 class="h3">Web Development</h3>
-            <p>Sites for organizations in Subsplash, WordPress, and Quarto, built so the team can keep running them after I hand them over.</p>
-            <div class="tile-tags"><span>Subsplash</span><span>WordPress</span><span>Quarto</span></div>
+            <p>Contract builds in Subsplash, WordPress, and Quarto, handed over so the team can keep running them.</p>
           </div>
         </a>
 
-        <a class="tile tile-sm reveal" href="sound.html">
+        <a class="tile tile-4 reveal reveal-d1" href="sound.html">
           <div class="tile-art" aria-hidden="true">
-            <svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" fill="none">
+            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" fill="none">
               <g stroke="#8ab4f8" stroke-opacity=".3" stroke-width="1.5">
-                <path d="M60 62v122M108 62v122M156 62v122M204 62v122M252 62v122M300 62v122M348 62v122M396 62v122"/>
+                <path d="M64 78v148M112 78v148M160 78v148M208 78v148M256 78v148M304 78v148M352 78v148"/>
               </g>
               <g fill="#8ab4f8" fill-opacity=".5">
-                <rect x="52" y="128" width="16" height="7" rx="3.5"/>
-                <rect x="100" y="96" width="16" height="7" rx="3.5"/>
-                <rect x="148" y="148" width="16" height="7" rx="3.5"/>
-                <rect x="196" y="82" width="16" height="7" rx="3.5"/>
-                <rect x="244" y="136" width="16" height="7" rx="3.5"/>
-                <rect x="292" y="106" width="16" height="7" rx="3.5"/>
-                <rect x="340" y="158" width="16" height="7" rx="3.5"/>
-                <rect x="388" y="118" width="16" height="7" rx="3.5"/>
+                <rect x="56" y="150" width="16" height="7" rx="3.5"/>
+                <rect x="104" y="110" width="16" height="7" rx="3.5"/>
+                <rect x="152" y="176" width="16" height="7" rx="3.5"/>
+                <rect x="200" y="96" width="16" height="7" rx="3.5"/>
+                <rect x="248" y="160" width="16" height="7" rx="3.5"/>
+                <rect x="296" y="124" width="16" height="7" rx="3.5"/>
+                <rect x="344" y="186" width="16" height="7" rx="3.5"/>
               </g>
-              <path d="M40 232q14-30 28 0t28 0q14-42 28 0t28 0q14-24 28 0t28 0q14-38 28 0t28 0q14-28 28 0t28 0q14-34 28 0t28 0q14-22 28 0"
+              <path d="M40 272q16-32 32 0t32 0q16-46 32 0t32 0q16-26 32 0t32 0q16-42 32 0t32 0q16-30 32 0t32 0"
                     stroke="#8ab4f8" stroke-opacity=".4" stroke-width="1.8" stroke-linecap="round"/>
             </svg>
           </div>
           <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="tile-body">
             <h3 class="h3">Sound Production</h3>
-            <p>Front of house, stage setup, and teardown for churches, conferences, and campus events across Waco.</p>
+            <p>Contract front of house since 2022, for churches, conferences, and campus events across Waco.</p>
           </div>
         </a>
 
-        <a class="tile tile-sm reveal reveal-d1" href="projects.html">
+        <a class="tile tile-4 reveal reveal-d2" href="projects.html">
           <div class="tile-art" aria-hidden="true">
-            <svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" fill="none">
+            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" fill="none">
               <g fill="#8ab4f8" fill-opacity=".26">
-                <rect x="64" y="176" width="34" height="76" rx="5"/>
-                <rect x="112" y="140" width="34" height="112" rx="5"/>
-                <rect x="160" y="96" width="34" height="156" rx="5" fill-opacity=".5"/>
-                <rect x="208" y="158" width="34" height="94" rx="5"/>
-                <rect x="256" y="122" width="34" height="130" rx="5"/>
-                <rect x="304" y="188" width="34" height="64" rx="5"/>
-                <rect x="352" y="150" width="34" height="102" rx="5"/>
+                <rect x="52" y="196" width="32" height="72" rx="5"/>
+                <rect x="100" y="160" width="32" height="108" rx="5"/>
+                <rect x="148" y="116" width="32" height="152" rx="5" fill-opacity=".5"/>
+                <rect x="196" y="178" width="32" height="90" rx="5"/>
+                <rect x="244" y="142" width="32" height="126" rx="5"/>
+                <rect x="292" y="204" width="32" height="64" rx="5"/>
               </g>
-              <path d="M81 168 L129 132 L177 88 L225 150 L273 114 L321 180 L369 142"
+              <path d="M68 188 L116 152 L164 108 L212 170 L260 134 L308 196"
                     stroke="#8ab4f8" stroke-opacity=".55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
               <g fill="#0e1116" stroke="#8ab4f8" stroke-opacity=".7" stroke-width="1.8">
-                <circle cx="177" cy="88" r="6"/><circle cx="321" cy="180" r="6"/>
+                <circle cx="164" cy="108" r="6"/><circle cx="308" cy="196" r="6"/>
               </g>
             </svg>
           </div>
           <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="tile-body">
             <h3 class="h3">Projects</h3>
-            <p>The Baylor Faith Survey: a scrollytelling walkthrough of mentorship, community, and growth among students in campus ministries.</p>
+            <p>The Baylor Faith Survey, a scrollytelling walkthrough of survey data from students in campus ministries.</p>
           </div>
         </a>
 
@@ -164,19 +193,24 @@ format: html
       <h2 class="h2 reveal" style="margin-bottom:36px">Where I've worked</h2>
       <div class="exp-list">
         <div class="exp-row reveal">
-          <span class="exp-when">June 2025 to Present</span>
-          <span class="exp-role"><b>Undergraduate Researcher</b><span>Statistical model selection and algorithm development for Bayesian networks, under the URSA Research Grant</span></span>
-          <span class="exp-org">Baylor University</span>
+          <span class="exp-when">May 2026 to Present</span>
+          <span class="exp-role"><b>AI / Data Science Intern</b><span>Provider classification and routing models, a financial reporting tool, and a pricing app on Azure</span></span>
+          <span class="exp-org">Brado AI</span>
         </div>
         <div class="exp-row reveal reveal-d1">
-          <span class="exp-when">January 2025 to Present</span>
-          <span class="exp-role"><b>Production Team Lead</b><span>Logistics and technical production for weekly events with 500+ attendees, leading a team of 10 volunteers</span></span>
-          <span class="exp-org">Vertical Ministries</span>
+          <span class="exp-when">May 2025 to Jan 2026</span>
+          <span class="exp-role"><b>Undergraduate Researcher</b><span>Beta-divergence model selection for Bayesian networks, under the URSA Research Grant</span></span>
+          <span class="exp-org">Baylor University</span>
         </div>
         <div class="exp-row reveal reveal-d2">
-          <span class="exp-when">January 2025 to Present</span>
-          <span class="exp-role"><b>Sound Engineer Intern</b><span>Live audio for college, youth, and young adult ministries, plus setup and troubleshooting for special events</span></span>
-          <span class="exp-org">Harris Creek Church</span>
+          <span class="exp-when">Jan 2025 to Jan 2026</span>
+          <span class="exp-role"><b>Production Team Lead</b><span>Led 10 volunteers running weekly events with over 500 attendees</span></span>
+          <span class="exp-org">Vertical Ministries</span>
+        </div>
+        <div class="exp-row reveal reveal-d3">
+          <span class="exp-when">2022 to Present</span>
+          <span class="exp-role"><b>Contract Audio Engineer</b><span>Live production for churches, conferences, and large campus events across Waco</span></span>
+          <span class="exp-org">Independent</span>
         </div>
       </div>
       <p class="reveal reveal-d3" style="margin-top:28px">
@@ -189,7 +223,7 @@ format: html
     <div class="wrap page-contact">
       <span class="eyebrow reveal">Contact</span>
       <h2 class="h2 reveal">Get in touch</h2>
-      <p class="lede reveal reveal-d1">Research, a website for your organization, or sound for an event. Any of those is a good reason to email.</p>
+      <p class="lede reveal reveal-d1">A data science role, a website for your organization, or sound for an event. Any of those is a good reason to email.</p>
       <div class="pc-grid reveal reveal-d2">
         <div>
           <span class="label">General</span>

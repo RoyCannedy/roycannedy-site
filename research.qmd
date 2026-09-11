@@ -1,7 +1,7 @@
 ---
 title: "Research"
 pagetitle: "Research | Roy Cannedy"
-description: "Beta-divergence scoring for Bayesian networks and chain event graphs: undergraduate research at Baylor University under the URSA Research Grant."
+description: "Beta-divergence scoring for Bayesian networks and chain event graphs: URSA-funded undergraduate research at Baylor University, May 2025 to January 2026."
 format: html
 ---
 
@@ -10,9 +10,9 @@ format: html
   <section class="page-hero">
     <div class="wrap">
       <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
-      <span class="eyebrow reveal">Research</span>
+      <span class="eyebrow reveal">Research · May 2025 to Jan 2026</span>
       <h1 class="display reveal">Scoring a network when the data <em>misbehaves</em>.</h1>
-      <p class="lede reveal reveal-d1">Standard Bayesian network structure learning scores candidate graphs with KL divergence. It works, until the data is sparse, imbalanced, or contaminated. I'm testing beta-divergence as the alternative, under Baylor's URSA Research Grant.</p>
+      <p class="lede reveal reveal-d1">Standard Bayesian network structure learning scores candidate graphs with KL divergence. It works, until the data is sparse, imbalanced, or contaminated. I spent a year testing beta-divergence as the alternative, funded by a competitive URSA Research Grant at Baylor.</p>
     </div>
   </section>
 
@@ -29,12 +29,12 @@ format: html
 
       <div class="case-full reveal">
         <div class="case-copy">
-          <h2 class="h2">What I'm building</h2>
+          <h2 class="h2">What I built</h2>
           <ul class="skill-list">
             <li>Custom R functions implementing beta-divergence scoring inside the <strong>bnlearn</strong> framework, written to slot into the existing structure-learning API rather than sit beside it.</li>
-            <li>Validation against healthcare and radicalization datasets, where sparsity and class imbalance are the norm rather than the exception.</li>
-            <li>Simulation sweeps across β values to measure structural sensitivity, documenting where edges appear, disappear, and reverse direction as β moves.</li>
-            <li>An open-source contribution in preparation for CRAN submission, with reproducible workflows and version control throughout.</li>
+            <li>Validation against two real-world datasets, healthcare and radicalization, where sparsity and class imbalance are the norm rather than the exception.</li>
+            <li>Simulation sweeps across a range of β values to measure structural sensitivity and model robustness, documenting where edges appear, disappear, and reverse direction as β moves.</li>
+            <li>An open-source R package packaged for CRAN submission, with reproducible workflows and version control throughout.</li>
           </ul>
           <div class="skills-tags">
             <span>R</span><span>bnlearn</span><span>Bayesian networks</span><span>Chain event graphs</span>
@@ -45,8 +45,8 @@ format: html
 
       <div class="case-full reveal">
         <div class="case-copy">
-          <h2 class="h2">Where it's going</h2>
-          <p>Next up is a poster for Baylor's Faculty Research Day and a manuscript drafted for submission to the R Journal. The work runs alongside faculty mentors and peers, refining the research questions, troubleshooting code, and evaluating how the models actually perform.</p>
+          <h2 class="h2">Where it landed</h2>
+          <p>The findings went out as data visualizations and a Faculty Research Day poster at Baylor. The work ran alongside faculty mentors and peers: refining the research questions, troubleshooting code, and evaluating how the models actually performed.</p>
         </div>
         <div class="doc">
           <div class="doc-label">

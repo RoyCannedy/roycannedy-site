@@ -1,0 +1,94 @@
+---
+title: "Brado AI"
+pagetitle: "Machine Learning at Brado AI | Roy Cannedy"
+description: "AI and Data Science intern at Brado AI: provider classification and routing models over real claims data, a financial reporting tool, and a pricing application on Azure."
+format: html
+---
+
+```{=html}
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
+      <span class="eyebrow reveal">Brado AI · AI / Data Science Intern</span>
+      <h1 class="display reveal">Models that actually <em>ship</em>.</h1>
+      <p class="lede reveal reveal-d1">Brado AI builds precision navigation and provider routing for healthcare. Since May 2026 I've worked on the models that decide which provider a patient should see, and on the internal tools the rest of the company runs on. Everything here went to production, not into a notebook.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:24px">
+    <div class="wrap">
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <span class="eyebrow">Classification</span>
+          <h2 class="h2">Evaluators and proceduralists</h2>
+          <p>Routing a patient well means knowing what a provider actually does. I built a logistic regression model that classifies healthcare providers as evaluators or proceduralists across 15 medical specialties at 77% accuracy, feeding the company's precision navigation routing algorithm.</p>
+          <div class="skills-tags">
+            <span>Python</span><span>scikit-learn</span><span>Logistic regression</span><span>Feature engineering</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <span class="eyebrow">Data engineering</span>
+          <h2 class="h2">A claims index from 205,000 rows</h2>
+          <p>Raw cardiology claims arrive messy. I engineered an index from a 205,000-row dataset: resolving provider names to National Provider Identifiers, computing monthly CPT and ICD share fractions, and mining 762 ICD-to-CPT association rules, with cold-start handling so a provider new to the system still routes sensibly.</p>
+          <p>Along the way I found a case-folding bug that had been silently duplicating diagnosis code keys, and corrected the output to a validated 16,040-entry dataset.</p>
+          <div class="skills-tags">
+            <span>pandas</span><span>Association rules</span><span>NPI resolution</span><span>Data validation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <span class="eyebrow">Modeling</span>
+          <h2 class="h2">A routing model that beat the baseline</h2>
+          <p>I trained a 300-tree random forest routing model that delivered a 23% relative lift in Precision@5 for low-volume procedure codes over the centroid baseline. It shipped as production YAML lookup files with hierarchical fallback logic, so the gain survives contact with codes the model has barely seen.</p>
+          <div class="skills-tags">
+            <span>Random forest</span><span>Precision@5</span><span>YAML</span><span>Fallback logic</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <span class="eyebrow">Internal tooling</span>
+          <h2 class="h2">NetSuite exports into real statements</h2>
+          <p>Finance was rebuilding the same reports by hand every month. I designed and shipped a single-file HTML and JavaScript tool, built on SheetJS, that converts NetSuite trial balance exports into income statements and balance sheets, verified line for line against production reports, with Excel and PDF export. One file, no install, no server.</p>
+          <div class="skills-tags">
+            <span>JavaScript</span><span>SheetJS</span><span>NetSuite</span><span>Excel and PDF export</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <span class="eyebrow">Application</span>
+          <h2 class="h2">Pricing and ROI, on Azure</h2>
+          <p>I developed and iterated a healthcare pricing and ROI web application on Azure behind a CI/CD pipeline. It carries a three-layer pricing model, an interactive county-level map, scenario save-and-versioning, and one-click PDF proposal generation.</p>
+          <div class="skills-tags">
+            <span>Azure</span><span>Azure DevOps</span><span>CI/CD</span><span>Data visualization</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-contact" style="padding-top:40px">
+        <div class="pc-grid reveal">
+          <div>
+            <span class="label">Talk data science</span>
+            <a href="mailto:roygcannedy@gmail.com">roygcannedy@gmail.com</a>
+          </div>
+          <div>
+            <span class="label">Résumé</span>
+            <a href="resume.html">The full version</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+```
