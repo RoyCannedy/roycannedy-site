@@ -1,7 +1,7 @@
 ---
 title: "Brado AI"
 pagetitle: "Machine Learning at Brado AI | Roy Cannedy"
-description: "AI and Data Science intern at Brado AI: provider classification and routing models over real claims data, a financial reporting tool, and a pricing application on Azure."
+description: "AI Intern at Brado AI: provider classification and routing models over real claims data, a financial reporting tool, and a pricing application on Azure."
 format: html
 ---
 
@@ -10,7 +10,7 @@ format: html
   <section class="page-hero">
     <div class="wrap">
       <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
-      <span class="eyebrow reveal">Brado AI · AI / Data Science Intern</span>
+      <span class="eyebrow reveal">Brado AI · AI Intern</span>
       <h1 class="display reveal">Models that actually <em>ship</em>.</h1>
       <p class="lede reveal reveal-d1">Brado AI builds precision navigation and provider routing for healthcare. Since May 2026 I've worked on the models that decide which provider a patient should see, and on the internal tools the rest of the company runs on. Everything here went to production, not into a notebook.</p>
     </div>

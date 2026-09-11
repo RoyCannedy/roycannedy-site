@@ -194,7 +194,7 @@ format: html
       <div class="exp-list">
         <div class="exp-row reveal">
           <span class="exp-when">May 2026 to Present</span>
-          <span class="exp-role"><b>AI / Data Science Intern</b><span>Provider classification and routing models, a financial reporting tool, and a pricing app on Azure</span></span>
+          <span class="exp-role"><b>AI Intern</b><span>Provider classification and routing models, a financial reporting tool, and a pricing app on Azure</span></span>
           <span class="exp-org">Brado AI</span>
         </div>
         <div class="exp-row reveal reveal-d1">

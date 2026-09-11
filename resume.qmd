@@ -56,7 +56,7 @@ format: html
           <span class="tl-node" aria-hidden="true"></span>
           <div class="res-when">May 2026 to Present</div>
           <div class="res-body">
-            <h3 class="h3">AI / Data Science Intern</h3>
+            <h3 class="h3">AI Intern</h3>
             <span class="org">Brado AI, St. Louis MO (Remote)</span>
             <ul>
               <li>Built a logistic regression model classifying healthcare providers as evaluators or proceduralists across 15 medical specialties at 77% accuracy, feeding the company's precision navigation routing algorithm.</li>
