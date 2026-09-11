@@ -1,7 +1,7 @@
 ---
 title: "Projects"
 pagetitle: "Projects | Roy Cannedy"
-description: "The Baylor Faith Survey — an interactive scrollytelling walkthrough of survey data from Baylor students in college ministries."
+description: "The Baylor Faith Survey: an interactive scrollytelling walkthrough of survey data from Baylor students in college ministries."
 format: html
 ---
 
@@ -22,14 +22,14 @@ format: html
       <div class="case-full reveal">
         <div class="case-copy">
           <h2 class="h2">Baylor Faith Survey</h2>
-          <p><strong>With Elijah Kelley.</strong> A scrollytelling walkthrough of survey responses from Baylor students involved in college ministries — showing patterns in mentorship, faith struggles, community, and growth. Each section pairs one question with the chart that answers it, so the reader moves through the findings in the order that makes them make sense.</p>
+          <p><strong>With Elijah Kelley.</strong> A scrollytelling walkthrough of survey responses from Baylor students involved in college ministries, showing patterns in mentorship, faith struggles, community, and growth. Each section pairs one question with the chart that answers it, so the reader moves through the findings in the order that makes them make sense.</p>
           <div class="skills-tags">
             <span>R</span><span>Quarto</span><span>Data visualization</span><span>Scrollytelling</span><span>Survey analysis</span>
           </div>
         </div>
         <div class="doc">
           <div class="doc-label">
-            <span>Interactive — best viewed full screen</span>
+            <span>Interactive, best viewed full screen</span>
             <a href="assets/baylor-faith-survey.html" target="_blank" rel="noopener">Open full screen</a>
           </div>
           <iframe src="assets/baylor-faith-survey.html" style="height:680px" title="Baylor Faith Survey" loading="lazy"></iframe>
@@ -39,7 +39,7 @@ format: html
       <div class="case-full reveal">
         <div class="case-copy">
           <h2 class="h2">Beta-divergence model selection</h2>
-          <p>The research project — custom R scoring functions for Bayesian networks, simulation sweeps across β, and an open-source contribution headed for CRAN. It has its own page.</p>
+          <p>The research project: custom R scoring functions for Bayesian networks, simulation sweeps across β, and an open-source contribution headed for CRAN. It has its own page.</p>
           <p style="margin-top:22px"><a class="btn btn-ghost" href="research.html">Read about the research</a></p>
         </div>
       </div>

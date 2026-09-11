@@ -33,13 +33,7 @@ format: html
   <section id="about">
     <div class="wrap">
       <h2 class="h2 reveal">Analytical underneath,<br>hands-on in the room.</h2>
-      <p class="lede reveal reveal-d1">I work on statistical model selection — custom scoring functions for Bayesian networks, built in R and headed for an open-source package. The same instinct shows up away from the terminal: I lead the production team for the largest on-campus ministry at Baylor and run front of house for churches and conferences across Waco. I graduate from Baylor in May 2027 with a B.S. in Data Science.</p>
-      <div class="facts reveal reveal-d2" style="margin-top:48px">
-        <div class="fact"><b>500+</b><span>weekly attendees supported</span></div>
-        <div class="fact"><b>10</b><span>production volunteers led</span></div>
-        <div class="fact"><b>7</b><span>organizations mixed for</span></div>
-        <div class="fact"><b>3.66</b><span>GPA at Baylor</span></div>
-      </div>
+      <p class="lede reveal reveal-d1">I work on statistical model selection, building custom scoring functions for Bayesian networks in R and headed for an open-source package. The same instinct shows up away from the terminal: I lead the production team for the largest on-campus ministry at Baylor and run front of house for churches and conferences across Waco. I graduate from Baylor in May 2027 with a B.S. in Data Science.</p>
     </div>
   </section>
 
@@ -74,7 +68,7 @@ format: html
           <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="tile-body">
             <h3 class="h3">Research</h3>
-            <p>Beta-divergence scoring for Bayesian networks and chain event graphs — custom R functions, simulation sweeps, and an open-source package headed for CRAN.</p>
+            <p>Beta-divergence scoring for Bayesian networks and chain event graphs. Custom R functions, simulation sweeps, and an open-source package headed for CRAN.</p>
             <div class="tile-tags"><span>R</span><span>bnlearn</span><span>URSA Grant</span></div>
           </div>
         </a>
@@ -103,7 +97,7 @@ format: html
           <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="tile-body">
             <h3 class="h3">Web Development</h3>
-            <p>Sites for organizations in Subsplash, WordPress, and Quarto — built so the team can keep running them after I hand them over.</p>
+            <p>Sites for organizations in Subsplash, WordPress, and Quarto, built so the team can keep running them after I hand them over.</p>
             <div class="tile-tags"><span>Subsplash</span><span>WordPress</span><span>Quarto</span></div>
           </div>
         </a>
@@ -157,7 +151,7 @@ format: html
           <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="tile-body">
             <h3 class="h3">Projects</h3>
-            <p>The Baylor Faith Survey — a scrollytelling walkthrough of mentorship, community, and growth among students in campus ministries.</p>
+            <p>The Baylor Faith Survey: a scrollytelling walkthrough of mentorship, community, and growth among students in campus ministries.</p>
           </div>
         </a>
 
@@ -170,17 +164,17 @@ format: html
       <h2 class="h2 reveal" style="margin-bottom:36px">Where I've worked</h2>
       <div class="exp-list">
         <div class="exp-row reveal">
-          <span class="exp-when">June 2025 — Present</span>
+          <span class="exp-when">June 2025 to Present</span>
           <span class="exp-role"><b>Undergraduate Researcher</b><span>Statistical model selection and algorithm development for Bayesian networks, under the URSA Research Grant</span></span>
           <span class="exp-org">Baylor University</span>
         </div>
         <div class="exp-row reveal reveal-d1">
-          <span class="exp-when">January 2025 — Present</span>
+          <span class="exp-when">January 2025 to Present</span>
           <span class="exp-role"><b>Production Team Lead</b><span>Logistics and technical production for weekly events with 500+ attendees, leading a team of 10 volunteers</span></span>
           <span class="exp-org">Vertical Ministries</span>
         </div>
         <div class="exp-row reveal reveal-d2">
-          <span class="exp-when">January 2025 — Present</span>
+          <span class="exp-when">January 2025 to Present</span>
           <span class="exp-role"><b>Sound Engineer Intern</b><span>Live audio for college, youth, and young adult ministries, plus setup and troubleshooting for special events</span></span>
           <span class="exp-org">Harris Creek Church</span>
         </div>
@@ -195,7 +189,7 @@ format: html
     <div class="wrap page-contact">
       <span class="eyebrow reveal">Contact</span>
       <h2 class="h2 reveal">Get in touch</h2>
-      <p class="lede reveal reveal-d1">Research, a website for your organization, or sound for an event — any of those is a good reason to email.</p>
+      <p class="lede reveal reveal-d1">Research, a website for your organization, or sound for an event. Any of those is a good reason to email.</p>
       <div class="pc-grid reveal reveal-d2">
         <div>
           <span class="label">General</span>

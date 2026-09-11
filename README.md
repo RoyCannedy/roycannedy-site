@@ -1,4 +1,4 @@
-# Roy Cannedy — personal site
+# Roy Cannedy, personal site
 
 Personal site for Roy Cannedy: Data Science at Baylor University, Bayesian network
 research, web development, and live sound production.
@@ -21,7 +21,7 @@ Nav and footer are shared includes in `_includes/`, pulled in by
 
 ## Design
 
-Plain HTML and CSS on top of Quarto — no build step beyond `quarto render`,
+Plain HTML and CSS on top of Quarto, with no build step beyond `quarto render`
 no runtime dependencies. Fonts (Fraunces + Satoshi) and every asset are
 self-hosted, so nothing is fetched from a third party.
 
@@ -29,7 +29,7 @@ The design system is ported from the Victoria Haynes portfolio's classic
 layout, repainted on a dark slate palette with a single blue accent.
 Shape rule: buttons and tags are pills, cards and media are 14px.
 Motion is a session-gated preloader, a typewriter headline, scroll reveals,
-and a scroll-driven timeline on the résumé page — all disabled under
+and a scroll-driven timeline on the résumé page, all disabled under
 `prefers-reduced-motion`.
 
 ## Editing

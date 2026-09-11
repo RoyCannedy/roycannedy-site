@@ -88,7 +88,7 @@ const typed = document.getElementById('typed');
 if (typed && matchMedia('(min-width: 768px)').matches) {
   const words = (typed.dataset.words || '').split('|').filter(Boolean);
   if (!words.length) {
-    // nothing to cycle — leave the server-rendered word in place
+    // nothing to cycle, so leave the server-rendered word in place
   } else if (reduceMotion) {
     typed.textContent = words[0];
   } else {

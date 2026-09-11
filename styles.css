@@ -1,4 +1,4 @@
-/* Roy Cannedy — personal site
+/* Roy Cannedy, personal site
    Design system ported from the Victoria Haynes portfolio (classic/).
    Shape rule: buttons + tags = pill; cards, media, inputs = 14px.
    One accent: blue. One neutral family: cool slate. Theme: dark. */
@@ -18,7 +18,7 @@
 :root {
   --bg:#0e1116; --surface:#161a21; --surface-2:#1d222b; --ink:#e8ecf1; --muted:#98a3b0;
   --line:rgba(232,236,241,.13);
-  --accent:#8ab4f8;            /* fills — pair with --accent-ink for text */
+  --accent:#8ab4f8;            /* fills: pair with --accent-ink for text */
   --accent-ink:#0d1117;        /* text sitting on an accent fill */
   --accent-text:#8ab4f8;       /* accent used as text on the dark ground */
   --accent-soft:rgba(138,180,248,.11);
@@ -29,7 +29,7 @@
   color-scheme:dark;
 }
 
-/* Quarto injects its own title block — we render our own header */
+/* Quarto injects its own title block; we render our own header */
 #title-block-header, .quarto-title-block, header#title-block-header { display:none !important; }
 
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -150,18 +150,6 @@ section { padding:96px 0; }
 @media (max-width:900px) {
   .hero-grid { grid-template-columns:1fr; gap:44px; }
   .hero-photo { justify-self:start; }
-}
-
-/* ---------- Facts strip ---------- */
-.facts { display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:1px solid var(--line); }
-.fact { padding:28px 24px 0; }
-.fact + .fact { border-left:1px solid var(--line); }
-.fact b { display:block; font-size:clamp(28px,3.4vw,40px); font-weight:900; letter-spacing:-.03em; }
-.fact span { font-size:14px; color:var(--muted); }
-@media (max-width:767px) {
-  .facts { grid-template-columns:1fr 1fr; }
-  .fact { padding:20px 16px 0; }
-  .fact:nth-child(3) { border-left:0; }
 }
 
 /* ---------- Project bento ---------- */

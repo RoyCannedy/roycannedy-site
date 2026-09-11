@@ -1,7 +1,7 @@
 ---
 title: "Web Development"
 pagetitle: "Web Development | Roy Cannedy"
-description: "Websites for organizations in Subsplash, WordPress, and Quarto — built so the team can maintain them."
+description: "Websites for organizations in Subsplash, WordPress, and Quarto, built so the team can maintain them."
 format: html
 ---
 
@@ -26,7 +26,7 @@ format: html
         <div class="case-copy">
           <span class="eyebrow">Subsplash</span>
           <h2 class="h2">Vertical Ministries</h2>
-          <p>A full site rebuild for the largest student-led college ministry at Baylor — navigation, page structure, and the content system behind it. The rebuild covered how someone new finds a Monday night, how leadership is introduced, and how the team keeps everything current without me.</p>
+          <p>A full site rebuild for the largest student-led college ministry at Baylor: navigation, page structure, and the content system behind it. The rebuild covered how someone new finds a Monday night, how leadership is introduced, and how the team keeps everything current without me.</p>
           <div class="skills-tags">
             <span>Subsplash</span><span>Information architecture</span><span>Content system</span><span>Handoff docs</span>
           </div>
@@ -38,7 +38,7 @@ format: html
         <div class="case-copy">
           <span class="eyebrow">WordPress</span>
           <h2 class="h2">TLPCA</h2>
-          <p>Ongoing management and updates of the organization's WordPress site — content changes, structural fixes, and keeping the thing healthy over time rather than shipping once and disappearing.</p>
+          <p>Ongoing management and updates of the organization's WordPress site: content changes, structural fixes, and keeping the thing healthy over time rather than shipping once and disappearing.</p>
           <div class="skills-tags">
             <span>WordPress</span><span>Ongoing maintenance</span><span>Content updates</span>
           </div>
@@ -50,7 +50,7 @@ format: html
         <div class="case-copy">
           <span class="eyebrow">Quarto</span>
           <h2 class="h2">Data sites and reproducible reports</h2>
-          <p>Data-driven pages, reproducible reports, and project sites built in Quarto — where the analysis and the published page come from the same source and re-render on every push. This site is one of them: plain HTML and CSS on top of Quarto, deployed by GitHub Actions.</p>
+          <p>Data-driven pages, reproducible reports, and project sites built in Quarto, where the analysis and the published page come from the same source and re-render on every push. This site is one of them: plain HTML and CSS on top of Quarto, deployed by GitHub Actions.</p>
           <div class="skills-tags">
             <span>Quarto</span><span>R</span><span>Python</span><span>GitHub Actions</span><span>GitHub Pages</span>
           </div>

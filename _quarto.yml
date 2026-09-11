@@ -9,7 +9,7 @@ project:
 
 website:
   title: "Roy Cannedy"
-  description: "Roy Cannedy — Data Science student at Baylor. Research, web development, analytics, and live sound production."
+  description: "Roy Cannedy, Data Science student at Baylor. Research, web development, analytics, and live sound production."
   favicon: favicon.svg
   open-graph: true
   twitter-card: true

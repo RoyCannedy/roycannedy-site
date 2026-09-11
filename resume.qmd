@@ -1,7 +1,7 @@
 ---
 title: "Résumé"
 pagetitle: "Résumé | Roy Cannedy"
-description: "Education, experience, projects, and technical skills — Roy Cannedy, B.S. Data Science, Baylor University."
+description: "Education, experience, projects, and technical skills for Roy Cannedy, B.S. Data Science, Baylor University."
 format: html
 ---
 
@@ -42,7 +42,7 @@ format: html
         <div class="res-when">May 2027 (expected)</div>
         <div class="res-body">
           <h3 class="h3">B.S. Data Science</h3>
-          <span class="org">Baylor University — Waco, TX · Minor in Business · GPA 3.66</span>
+          <span class="org">Baylor University, Waco TX · Minor in Business · GPA 3.66</span>
           <ul>
             <li>Coursework in probability and statistics, linear algebra, algorithms and data structures, databases, machine learning, data visualization, and cloud computing.</li>
           </ul>
@@ -54,10 +54,10 @@ format: html
 
         <div class="tl-item res-entry">
           <span class="tl-node" aria-hidden="true"></span>
-          <div class="res-when">June 2025 — Present</div>
+          <div class="res-when">June 2025 to Present</div>
           <div class="res-body">
             <h3 class="h3">Undergraduate Researcher</h3>
-            <span class="org">Baylor University — Waco, TX</span>
+            <span class="org">Baylor University, Waco TX</span>
             <ul>
               <li>Conducting undergraduate research under the URSA Research Grant, focused on statistical model selection and algorithm development for Bayesian networks.</li>
               <li>Building and testing custom R functions to support new scoring approaches, contributing to an open-source package in preparation for CRAN submission.</li>
@@ -70,10 +70,10 @@ format: html
 
         <div class="tl-item res-entry">
           <span class="tl-node" aria-hidden="true"></span>
-          <div class="res-when">January 2025 — Present</div>
+          <div class="res-when">January 2025 to Present</div>
           <div class="res-body">
             <h3 class="h3">Production Team Lead</h3>
-            <span class="org">Vertical Ministries — Waco, TX</span>
+            <span class="org">Vertical Ministries, Waco TX</span>
             <ul>
               <li>Coordinating logistics for the largest on-campus ministry at Baylor, supporting weekly events with over 500 attendees.</li>
               <li>Leading a team of 10 volunteers, training new members, and keeping Monday night operations running.</li>
@@ -84,10 +84,10 @@ format: html
 
         <div class="tl-item res-entry">
           <span class="tl-node" aria-hidden="true"></span>
-          <div class="res-when">January 2025 — Present</div>
+          <div class="res-when">January 2025 to Present</div>
           <div class="res-body">
             <h3 class="h3">Sound Engineer Intern</h3>
-            <span class="org">Harris Creek Church — Waco, TX</span>
+            <span class="org">Harris Creek Church, Waco TX</span>
             <ul>
               <li>Running sound for college, youth, and young adult ministries, holding audio quality in live environments.</li>
               <li>Assisting with setup and troubleshooting for special events, learning from seasoned professionals in church production.</li>
@@ -101,10 +101,10 @@ format: html
 
       <div class="season-h reveal"><h2>Projects</h2></div>
       <div class="res-entry reveal">
-        <div class="res-when">June 2025 — Present</div>
+        <div class="res-when">June 2025 to Present</div>
         <div class="res-body">
           <h3 class="h3">Beta-Divergence Model Selection Research</h3>
-          <span class="org">Baylor University — Waco, TX</span>
+          <span class="org">Baylor University, Waco TX</span>
           <ul>
             <li>Investigating beta-divergence as an alternative scoring method for Bayesian networks and chain event graphs, beyond the standard KL-divergence approach.</li>
             <li>Designing custom R functions to implement beta-divergence scoring inside the bnlearn framework, validated against healthcare and radicalization datasets.</li>
