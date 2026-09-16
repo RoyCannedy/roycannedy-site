@@ -1,7 +1,7 @@
 ---
 title: "Projects"
 pagetitle: "Projects | Roy Cannedy"
-description: "The Baylor Faith Survey: an interactive scrollytelling walkthrough of survey data from Baylor students in college ministries."
+description: "Belonging, an interdisciplinary data and fiber art project on immigration and detention in Waco, and the Baylor Faith Survey, a scrollytelling walkthrough of survey data from Baylor students."
 format: html
 ---
 
@@ -11,13 +11,27 @@ format: html
     <div class="wrap">
       <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
       <span class="eyebrow reveal">Projects</span>
-      <h1 class="display reveal">Survey data, <em>told as a story</em>.</h1>
-      <p class="lede reveal reveal-d1">A table of survey responses tells you almost nothing at a glance. The Baylor Faith Survey walks you through the same data one finding at a time, so the patterns land before the numbers do.</p>
+      <h1 class="display reveal">Data, <em>told as a story</em>.</h1>
+      <p class="lede reveal reveal-d1">A table of responses tells you almost nothing at a glance. These projects put the same records into a form you can actually move through: a walkthrough you scroll, a composition you hear, a panel you stand in front of.</p>
     </div>
   </section>
 
   <section style="padding-top:24px">
     <div class="wrap">
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <span class="eyebrow">Baylor University · Spring 2026</span>
+          <h2 class="h2">Belonging // Pertenencia</h2>
+          <p>An interdisciplinary data and fiber art project made by Baylor students from Data Science, Theatre Arts, and the Department of Art and Art History. It creates space for civic dialogue about immigration and detention, and holds vigil for who and what has been lost in Waco. We gathered 209 community responses to the question "who have borders separated you from?", worked from ICE detention records obtained by FOIA request, and visualized both in sound and in fiber. I was one of seventeen on the design team.</p>
+          <div class="skills-tags">
+            <span>Python</span><span>pandas</span><span>MIDIUtil</span><span>Sonification</span><span>FOIA records</span><span>Fiber art</span>
+          </div>
+          <p style="margin-top:22px">
+            <a class="btn btn-primary" href="belonging.html">Read the full project</a>
+          </p>
+        </div>
+      </div>
 
       <div class="case-full reveal">
         <div class="case-copy">

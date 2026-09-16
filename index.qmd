@@ -1,7 +1,7 @@
 ---
 title: "Roy Cannedy"
 pagetitle: "Roy Cannedy | Data Science at Baylor"
-description: "Data Science candidate at Baylor University. Machine learning and data tools at Brado AI, Bayesian network research, websites for organizations, and live sound production."
+description: "Data Science candidate at Baylor University. Machine learning and data tools at Brado AI, Bayesian network research, civic data and fiber art, websites for organizations, and live sound production."
 format: html
 ---
 
@@ -180,7 +180,7 @@ format: html
           <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="tile-body">
             <h3 class="h3">Projects</h3>
-            <p>The Baylor Faith Survey, a scrollytelling walkthrough of survey data from students in campus ministries.</p>
+            <p>Belonging, a data and fiber art installation on immigration and detention in Waco. Plus the Baylor Faith Survey.</p>
           </div>
         </a>
 

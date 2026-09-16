@@ -353,3 +353,8 @@ footer { border-top:1px solid var(--line); padding:28px 0 40px; }
   .tl-rail { left:7px; }
   .tl-node { left:-39px; top:36px; }
 }
+
+/* ---------- inline name lists (project credits) ---------- */
+.names { list-style:none; display:flex; flex-wrap:wrap; max-width:72ch; margin-top:12px; }
+.names li { font-size:14.5px; color:var(--muted); }
+.names li:not(:last-child)::after { content:"·"; opacity:.42; padding:0 9px; }
