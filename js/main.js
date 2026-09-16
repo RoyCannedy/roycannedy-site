@@ -137,3 +137,26 @@ if (tls.length) {
   updateTl();
   setTimeout(updateTl, 400);
 }
+
+// ---------- lightbox for zoomable images ----------
+const zoomables = document.querySelectorAll('[data-zoom]');
+if (zoomables.length) {
+  const box = document.createElement('div');
+  box.className = 'lightbox';
+  box.innerHTML = '<button class="lightbox-close" aria-label="Close image">&times;</button><img alt="">';
+  document.body.appendChild(box);
+  const boxImg = box.querySelector('img');
+  const close = () => { box.classList.remove('open'); document.body.style.overflow = ''; };
+  zoomables.forEach(el => {
+    el.addEventListener('click', () => {
+      const img = el.tagName === 'IMG' ? el : el.querySelector('img');
+      if (!img) return;
+      boxImg.src = img.currentSrc || img.src;
+      boxImg.alt = img.alt;
+      box.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+}

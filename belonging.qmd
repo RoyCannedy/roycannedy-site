@@ -16,6 +16,10 @@ format: html
       <div class="hero-ctas reveal reveal-d2" style="margin-top:28px">
         <a class="btn btn-primary" href="https://fiber-belonging.netlify.app/" target="_blank" rel="noopener">Visit the project site</a>
       </div>
+      <figure class="fig reveal reveal-d2" data-zoom>
+        <img src="assets/belonging/triptych.jpg" alt="The Belonging triptych installed outdoors: three tall fabric panels, one gold and covered in printed flowers, one indigo, one in warm reds, hung side by side from a frame" width="1800" height="1200" loading="eager">
+        <figcaption>The triptych: three panels linked by common threads, standing as a three-dimensional Venn diagram.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -32,6 +36,16 @@ format: html
             <span>Civic data</span><span>Data visualization</span><span>Sonification</span><span>Fiber art</span><span>Interdisciplinary</span>
           </div>
         </div>
+        <div class="fig-duo reveal">
+          <figure data-zoom>
+            <img src="assets/belonging/trees.jpg" alt="The triptych outdoors among trees, sunlight coming through the fabric panels" width="1700" height="1133" loading="lazy">
+            <figcaption>Installed outdoors, the panels read differently with light behind them.</figcaption>
+          </figure>
+          <figure data-zoom>
+            <img src="assets/belonging/viewer.jpg" alt="A visitor standing in front of one of the panels indoors, giving a sense of its full height" width="1600" height="1067" loading="lazy">
+            <figcaption>Indoors, at the scale of a person standing in front of it.</figcaption>
+          </figure>
+        </div>
       </div>
 
       <div class="case-full reveal">
@@ -43,6 +57,16 @@ format: html
           <div class="skills-tags">
             <span>Field collection</span><span>Survey design</span><span>209 responses</span>
           </div>
+        </div>
+        <div class="fig-duo reveal">
+          <figure data-zoom>
+            <img src="assets/belonging/layout.jpg" alt="Students kneeling on the floor of a studio, arranging dyed and printed fabric squares into a grid" width="1600" height="1067" loading="lazy">
+            <figcaption>Laying the squares out in the studio before they were joined.</figcaption>
+          </figure>
+          <figure data-zoom>
+            <img src="assets/belonging/squares.jpg" alt="A large grid of dyed fabric squares in gold, indigo, and white spread across the floor" width="1600" height="1067" loading="lazy">
+            <figcaption>Every square was dyed and printed by hand.</figcaption>
+          </figure>
         </div>
       </div>
 
@@ -68,6 +92,10 @@ format: html
             <span>Python</span><span>pandas</span><span>numpy</span><span>MIDIUtil</span><span>MIDI</span>
           </div>
         </div>
+        <figure class="fig fig-plot reveal" data-zoom>
+          <img src="assets/belonging/sonification-plot.png" alt="Scatter plot titled People vs Scaled Detention Length, showing roughly 1,700 points with scaled detention length on the vertical axis and person index on the horizontal axis, dense along the bottom and scattered upward" width="640" height="480" loading="lazy">
+          <figcaption>Every point is one person, and one note. The dense band along the bottom is short stays; the scatter above it is what the log transform keeps audible instead of letting it swamp the piece.</figcaption>
+        </figure>
       </div>
 
       <div class="case-full reveal">
@@ -79,6 +107,20 @@ format: html
           <div class="skills-tags">
             <span>Encoding</span><span>Fiber surface design</span><span>Community fabrication</span>
           </div>
+        </div>
+        <figure class="fig reveal" data-zoom>
+          <img src="assets/belonging/flowers.jpg" alt="Close view of the panel surface: printed flowers in pink, blue, purple, and orange scattered across a grid of pale dyed squares" width="1600" height="1067" loading="lazy">
+          <figcaption>Each flower stands for five detention stays, and the type of flower encodes the citizenship country of the people it represents.</figcaption>
+        </figure>
+        <div class="fig-duo reveal">
+          <figure data-zoom>
+            <img src="assets/belonging/indigo.jpg" alt="Detail of the indigo panel, deep blue squares with pale resist-dyed patterns and a dark red flower" width="1600" height="1067" loading="lazy">
+            <figcaption>The indigo panel.</figcaption>
+          </figure>
+          <figure data-zoom>
+            <img src="assets/belonging/detail.jpg" alt="Close detail of the gold panel edge with a braided cord threaded through it" width="1600" height="1067" loading="lazy">
+            <figcaption>The common threads that tie the three panels together.</figcaption>
+          </figure>
         </div>
       </div>
 
@@ -107,6 +149,10 @@ format: html
           <p style="margin-top:26px">Following a workshop led at Baylor by Jose Duarte. Full credits, including faculty, community organizations, and documentation, are on the project site.</p>
           <p style="margin-top:22px"><a class="btn btn-ghost" href="https://fiber-belonging.netlify.app/" target="_blank" rel="noopener">fiber-belonging.netlify.app</a></p>
         </div>
+        <figure class="fig reveal" data-zoom>
+          <img src="assets/belonging/team.jpg" alt="The Belonging team gathered in front of the installed panels" width="1600" height="1067" loading="lazy">
+          <figcaption>Photographs from the project, by Justin Demsky and the project team.</figcaption>
+        </figure>
       </div>
 
       <div class="page-contact" style="padding-top:40px">

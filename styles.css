@@ -358,3 +358,28 @@ footer { border-top:1px solid var(--line); padding:28px 0 40px; }
 .names { list-style:none; display:flex; flex-wrap:wrap; max-width:72ch; margin-top:12px; }
 .names li { font-size:14.5px; color:var(--muted); }
 .names li:not(:last-child)::after { content:"·"; opacity:.42; padding:0 9px; }
+
+/* ---------- Figures ---------- */
+.fig { margin:28px 0 0; }
+.fig img { width:100%; height:auto; border-radius:var(--r-card); border:1px solid var(--line);
+  box-shadow:var(--shadow); cursor:zoom-in; transition:transform .35s var(--ease); }
+.fig img:hover { transform:translateY(-3px); }
+.fig figcaption { font-size:13px; color:var(--muted); padding-top:11px; max-width:70ch; }
+.fig-duo { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:28px; }
+.fig-duo figure { margin:0; }
+.fig-duo img { width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:var(--r-card);
+  border:1px solid var(--line); box-shadow:var(--shadow); cursor:zoom-in; transition:transform .35s var(--ease); }
+.fig-duo img:hover { transform:translateY(-3px); }
+.fig-duo figcaption { font-size:13px; color:var(--muted); padding-top:9px; }
+@media (max-width:700px) { .fig-duo { grid-template-columns:1fr; } }
+/* the sonification scatter plot is a white-ground chart; give it a mat */
+.fig-plot img { background:#fff; padding:16px; }
+
+/* ---------- Lightbox ---------- */
+.lightbox { position:fixed; inset:0; z-index:80; background:rgba(6,8,11,.92); display:none; place-items:center;
+  padding:32px; cursor:zoom-out; }
+.lightbox.open { display:grid; }
+.lightbox img { max-width:min(1400px,94vw); max-height:88vh; width:auto; height:auto;
+  border-radius:var(--r-card); box-shadow:0 30px 90px rgba(0,0,0,.7); }
+.lightbox-close { position:fixed; top:20px; right:24px; background:rgba(255,255,255,.14); border:0; color:#fff;
+  width:44px; height:44px; border-radius:var(--r-pill); font-size:20px; cursor:pointer; }

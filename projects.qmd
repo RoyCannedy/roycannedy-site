@@ -1,7 +1,7 @@
 ---
 title: "Projects"
 pagetitle: "Projects | Roy Cannedy"
-description: "Belonging, an interdisciplinary data and fiber art project on immigration and detention in Waco, and the Baylor Faith Survey, a scrollytelling walkthrough of survey data from Baylor students."
+description: "Beta-divergence model selection for Bayesian networks, Belonging, an interdisciplinary data and fiber art project on immigration and detention in Waco, and the Baylor Faith Survey."
 format: html
 ---
 
@@ -12,12 +12,33 @@ format: html
       <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
       <span class="eyebrow reveal">Projects</span>
       <h1 class="display reveal">Data, <em>told as a story</em>.</h1>
-      <p class="lede reveal reveal-d1">A table of responses tells you almost nothing at a glance. These projects put the same records into a form you can actually move through: a walkthrough you scroll, a composition you hear, a panel you stand in front of.</p>
+      <p class="lede reveal reveal-d1">A table of responses tells you almost nothing at a glance. These projects put the same records into a form you can actually move through: a score you read, a walkthrough you scroll, a composition you hear, a panel you stand in front of.</p>
     </div>
   </section>
 
   <section style="padding-top:24px">
     <div class="wrap">
+
+      <div class="case-full reveal">
+        <div class="case-copy">
+          <span class="eyebrow">Baylor University · May 2025 to Jan 2026 · URSA Research Grant</span>
+          <h2 class="h2">Beta-divergence model selection</h2>
+          <p>Bayesian network structure learning scores candidate graphs with KL divergence, which is efficient but unforgiving: a handful of contaminated observations can pull the selected structure somewhere it should not go. I spent a year testing beta-divergence as the alternative, on a competitive URSA Research Grant.</p>
+          <p>That meant custom R functions implementing beta-divergence scoring inside the <strong>bnlearn</strong> framework, validation against two real-world datasets where sparsity and class imbalance are the norm, and simulation sweeps across a range of β values to measure structural sensitivity and model robustness. The package is written up for CRAN submission, and the findings went out as a Faculty Research Day poster.</p>
+          <div class="skills-tags">
+            <span>R</span><span>bnlearn</span><span>Bayesian networks</span><span>Chain event graphs</span>
+            <span>Model selection</span><span>Simulation</span><span>LaTeX</span>
+          </div>
+          <p style="margin-top:22px"><a class="btn btn-ghost" href="research.html">More on the research</a></p>
+        </div>
+        <div class="doc">
+          <div class="doc-label">
+            <span>Faculty Research Day poster, with the simulation results</span>
+            <a href="assets/beta-divergence-poster.pdf" target="_blank" rel="noopener">Open PDF</a>
+          </div>
+          <iframe src="assets/beta-divergence-poster.pdf#toolbar=0&amp;view=FitH" style="height:620px" title="Beta divergence research poster" loading="lazy"></iframe>
+        </div>
+      </div>
 
       <div class="case-full reveal">
         <div class="case-copy">
@@ -31,6 +52,10 @@ format: html
             <a class="btn btn-primary" href="belonging.html">Read the full project</a>
           </p>
         </div>
+        <figure class="fig reveal" data-zoom>
+          <img src="assets/belonging/triptych.jpg" alt="The Belonging triptych installed outdoors: three tall fabric panels, one gold and covered in printed flowers, one indigo, one in warm reds, hung side by side from a frame" width="1800" height="1200" loading="lazy">
+          <figcaption>The finished triptych. Each flower stands for five detention stays, and the flower type encodes citizenship country.</figcaption>
+        </figure>
       </div>
 
       <div class="case-full reveal">
@@ -47,14 +72,6 @@ format: html
             <a href="assets/baylor-faith-survey.html" target="_blank" rel="noopener">Open full screen</a>
           </div>
           <iframe src="assets/baylor-faith-survey.html" style="height:680px" title="Baylor Faith Survey" loading="lazy"></iframe>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <h2 class="h2">Beta-divergence model selection</h2>
-          <p>The research project: custom R scoring functions for Bayesian networks, simulation sweeps across β, and an open-source contribution headed for CRAN. It has its own page.</p>
-          <p style="margin-top:22px"><a class="btn btn-ghost" href="research.html">Read about the research</a></p>
         </div>
       </div>
 
