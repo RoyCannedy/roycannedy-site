@@ -206,6 +206,24 @@ html:not(.js) .lane, html:not(.js) .years { display:none; }
 .lightbox img { max-width:100%; max-height:calc(100dvh - 56px); object-fit:contain; }
 .lightbox button { position:fixed; top:18px; right:18px; font:inherit; font-weight:600; padding:10px 18px; border:0; background:var(--accent); color:var(--accent-ink); cursor:pointer; }
 
+/* ---------- project charts (inline SVG) ---------- */
+.chart-fig { max-width:860px; }
+.fig-duo .chart-fig { max-width:none; }
+.fig-duo .chart-fig img { aspect-ratio:1; }
+.chart { display:block; width:100%; height:auto; padding:clamp(14px, 2.4vw, 28px); background:var(--panel); border:1px solid var(--line); font-size:14px; }
+.chart text { fill:var(--ink); }
+.chart .dim { fill:var(--muted); }
+.chart .hot { fill:var(--accent); }
+.chart .cold { fill:var(--control); }
+.chart .grid { stroke:var(--line); }
+.chart .base { stroke:var(--control); }
+.chart .cut { stroke:var(--ink); stroke-width:2; stroke-dasharray:5 5; }
+.chart .ci { stroke:var(--accent); stroke-width:3; }
+.jump { display:flex; flex-wrap:wrap; gap:6px 26px; margin-top:28px; }
+.jump a { padding:6px 0; color:var(--ink); text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:2px; text-underline-offset:.28em; }
+.jump a:hover { color:var(--accent); }
+@media (max-width:560px) { .chart { font-size:17px; padding:12px; } }
+
 /* ---------- audio ---------- */
 .player { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:20px; align-items:center; background:var(--panel); border:1px solid var(--line); padding:18px 22px; margin-top:32px; }
 .player button { font:inherit; font-weight:640; min-width:92px; padding:13px 18px; border:0; background:var(--accent); color:var(--accent-ink); cursor:pointer; }
