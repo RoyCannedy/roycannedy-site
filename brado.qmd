@@ -1,7 +1,7 @@
 ---
 title: "Brado AI"
 pagetitle: "Brado AI | Roy Cannedy"
-description: "AI Intern at Brado AI: provider classification and routing models over claims data, a financial reporting tool, and a pricing application on Azure."
+description: "AI Engineering Intern at Brado AI: provider classification and routing models over claims data, a financial reporting tool, and a pricing application on Azure."
 image: assets/og.jpg
 format: html
 ---
@@ -12,7 +12,7 @@ format: html
 <header class="page-head rust">
   <h1>Models and tools for healthcare routing</h1>
   <p class="lede">Brado AI builds precision navigation and provider routing for healthcare. I work on the models behind that routing, and on internal tools.</p>
-  <div class="facts-line"><span><b>Role</b> AI Intern</span><span><b>Since</b> May 2026</span><span><b>Where</b> St. Louis, remote</span></div>
+  <div class="facts-line"><span><b>Role</b> AI Engineering Intern</span><span><b>Since</b> May 2026</span><span><b>Where</b> St. Louis, remote</span></div>
 </header>
 <section class="block">
   <h2>A routing model that beat the baseline</h2>

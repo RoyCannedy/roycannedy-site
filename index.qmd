@@ -1,7 +1,7 @@
 ---
 title: "Roy Cannedy"
 pagetitle: "Roy Cannedy | Data Science and AI"
-description: "Roy Cannedy is a Data Science student at Baylor and an AI intern at Brado AI, building routing models, data tools, and statistical software."
+description: "Roy Cannedy is a Data Science student at Baylor and an AI engineering intern at Brado AI, building routing models, data tools, and statistical software."
 image: assets/og.jpg
 format: html
 ---
@@ -11,7 +11,7 @@ format: html
   <section class="patch hero gold c8">
     <h1>I turn raw data into things that ship.</h1>
     <div>
-      <p class="lede">I'm Roy Cannedy, an AI intern at Brado AI and a Data Science student at Baylor, graduating May 2027.</p>
+      <p class="lede">I'm Roy Cannedy, an AI engineering intern at Brado AI and a Data Science student at Baylor, graduating May 2027.</p>
       <div class="actions"><a class="btn" href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener">Download résumé</a><a class="more" href="#contact">Get in touch</a></div>
     </div>
   </section>

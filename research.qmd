@@ -34,7 +34,7 @@ format: html
   <h2>What I built</h2>
   <div><ul class="bullets">
 <li>Custom R functions for beta-divergence scoring within the bnlearn framework.</li>
-<li>Validation on healthcare and radicalization datasets.</li>
+<li>Validation on healthcare and simulated radicalization datasets.</li>
 <li>Simulation sweeps across β values to measure structural sensitivity and robustness.</li>
 <li>An open-source R package, prepared for CRAN submission.</li>
 </ul><p class="stack"><b>Built with</b> R, bnlearn, LaTeX, Git</p></div>
