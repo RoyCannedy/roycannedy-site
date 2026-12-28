@@ -15,7 +15,6 @@ research, web development, and live sound production.
 "Signal": one typeface (Archivo, self-hosted), warm near-black, one amber accent. Amber marks
 data, live controls, and links. `styles.css` holds the whole system and `js/main.js` the interactive parts:
 
-- Home chart: simulated points with a live Gaussian kernel smoother
 - Home timeline: set each `.clip` with `data-from` and `data-to` (leave `data-to` off for ongoing work)
 - Beta sweep: arc directions transcribed from the research poster
 - Belonging player: a one-minute excerpt of the sonification

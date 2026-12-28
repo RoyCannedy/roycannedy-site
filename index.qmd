@@ -19,14 +19,6 @@ format: html
       </div>
     </div>
   </div>
-  <div class="scope">
-    <canvas id="scope" role="img" aria-label="Scattered noisy data points with a fitted line running through them"></canvas>
-    <div class="wrap scope-controls">
-      <label for="smooth">Smoothing</label>
-      <input class="fader" id="smooth" type="range" min="0" max="100" value="62">
-      <span class="small">Simulated data and a live Gaussian kernel. Move the fader.</span>
-    </div>
-  </div>
 </section>
 
 <section class="section wrap" id="work">

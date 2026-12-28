@@ -1,4 +1,3 @@
-const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 
 // sizes a canvas for the screen's pixel ratio and hands back a ready context
@@ -21,54 +20,6 @@ function fit(canvas) {
   links.querySelectorAll('a').forEach(a => {
     if (a.getAttribute('href') === here) a.setAttribute('aria-current', 'page');
   });
-}
-
-// ---------- hero: noisy samples and a live kernel smoother ----------
-const scope = document.getElementById('scope');
-if (scope) {
-  const fader = document.getElementById('smooth');
-  let seed = 11;
-  const rand = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
-  const gauss = () => Math.sqrt(-2 * Math.log(rand())) * Math.cos(2 * Math.PI * rand());
-  const N = 280;
-  const y = Array.from({ length: N }, (_, i) => {
-    const t = i / N;
-    return .5 * Math.sin(t * 9.2 + .4) + .27 * Math.sin(t * 21 + 1) * (1 - t * .5) + gauss() * .26;
-  });
-  const smooth = bw => y.map((_, i) => {
-    let s = 0, k = 0;
-    const r = Math.ceil(bw * 3);
-    for (let j = Math.max(0, i - r); j <= Math.min(N - 1, i + r); j++) {
-      const g = Math.exp(-((i - j) ** 2) / (2 * bw * bw)); s += g * y[j]; k += g;
-    }
-    return s / k;
-  });
-  const draw = v => {
-    const { c, w, h } = fit(scope);
-    const px = i => (i / (N - 1)) * w, py = q => h / 2 - q * h * .36;
-    c.fillStyle = css('--quiet');
-    y.forEach((q, i) => { c.beginPath(); c.arc(px(i), py(q), w < 600 ? 1.5 : 2.2, 0, 7); c.fill(); });
-    c.strokeStyle = css('--accent'); c.lineWidth = w < 600 ? 2.5 : 3.5; c.lineJoin = 'round';
-    c.beginPath();
-    smooth(.25 + (v / 100) ** 2 * 16).forEach((q, i) => c[i ? 'lineTo' : 'moveTo'](px(i), py(q)));
-    c.stroke();
-  };
-  let raf = 0;
-  fader.addEventListener('input', () => { cancelAnimationFrame(raf); draw(+fader.value); });
-  addEventListener('resize', () => draw(+fader.value));
-  const target = +fader.value;
-  if (still) draw(target);
-  else {
-    const t0 = performance.now();
-    const step = now => {
-      const t = Math.max(0, Math.min((now - t0 - 350) / 1700, 1));
-      fader.value = target * (1 - (1 - t) ** 3);
-      draw(+fader.value);
-      if (t < 1) raf = requestAnimationFrame(step);
-    };
-    draw(0);
-    raf = requestAnimationFrame(step);
-  }
 }
 
 // ---------- multitrack timeline ----------
