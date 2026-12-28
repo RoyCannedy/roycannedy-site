@@ -1,250 +1,100 @@
 ---
 title: "Roy Cannedy"
-pagetitle: "Roy Cannedy | Data Science at Baylor"
-description: "Data Science candidate at Baylor University. Machine learning and data tools at Brado AI, Bayesian network research, civic data and fiber art, websites for organizations, and live sound production."
+pagetitle: "Roy Cannedy | Data Science and AI"
+description: "Roy Cannedy is a Data Science student at Baylor and an AI intern at Brado AI, building routing models, data tools, and statistical software."
+image: assets/og.jpg
 format: html
 ---
 
 ```{=html}
-<div class="loader" id="loader" aria-hidden="true">
-  <div>
-    <div class="loader-name">Roy <em>Cannedy</em></div>
-    <div class="loader-bar"><span></span></div>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-text">
+    <h1>I turn raw data into things that ship.</h1>
+    <div>
+      <p class="lede">I'm Roy Cannedy, an AI intern at Brado AI and a Data Science student at Baylor, graduating May 2027. I build models, data tools, and the software around them.</p>
+      <div class="actions">
+        <a class="btn" href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+        <a class="more" href="brado.html">See my work at Brado</a>
+      </div>
+    </div>
   </div>
-</div>
-
-<main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1 class="display reveal">Data science, from <br class="hero-br">raw data to <span class="sr-only">production.</span><span class="type-wrap" aria-hidden="true"><span id="typed" class="em-word" data-words="production|a routing model|an R package|a live mix">production</span>.<span class="caret"></span></span></h1>
-        <p class="lede reveal reveal-d1">I'm Roy Cannedy, a Data Science candidate at Baylor. I build and ship machine learning systems and data tools at Brado AI, a healthcare technology company. Before that I ran a URSA-funded research project on model selection for Bayesian networks. I also build websites for organizations and run live sound.</p>
-        <div class="hero-ctas reveal reveal-d2">
-          <a class="btn btn-primary" href="index.html#work">See the work</a>
-          <a class="btn btn-ghost" href="resume.html">Résumé</a>
-        </div>
-      </div>
-      <div class="hero-photo reveal reveal-d1">
-        <img src="assets/roy.jpg" alt="Roy Cannedy" width="1200" height="1200" fetchpriority="high">
-      </div>
+  <div class="scope">
+    <canvas id="scope" role="img" aria-label="Scattered noisy data points with a fitted line running through them"></canvas>
+    <div class="wrap scope-controls">
+      <label for="smooth">Smoothing</label>
+      <input class="fader" id="smooth" type="range" min="0" max="100" value="62">
+      <span class="small">Simulated data and a live Gaussian kernel. Move the fader.</span>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="about">
-    <div class="wrap">
-      <h2 class="h2 reveal">Analytical underneath,<br>hands-on in the room.</h2>
-      <p class="lede reveal reveal-d1">At Brado AI I work on provider classification and routing: logistic regression and random forests over real claims data, shipped as production lookup files rather than left in a notebook. The same instinct shows up away from the terminal. I led the production team for the largest on-campus ministry at Baylor, and I still run front of house for churches and conferences across Waco. I graduate from Baylor in May 2027 with a B.S. in Data Science.</p>
+<section class="section wrap" id="work">
+  <div class="section-head">
+    <h2>What I've been working on</h2>
+    <p>Each track is a role or project, placed on its real dates.</p>
+  </div>
+  <div class="tracks">
+    <a class="track" href="brado.html"><span class="track-label"><b>Brado AI</b><span>AI Intern, May 2026 to present</span></span><span class="lane"><span class="clip data" data-from="2026-05"></span></span></a>
+    <a class="track" href="belonging.html"><span class="track-label"><b>Belonging</b><span>Civic data and fiber art, spring 2026</span></span><span class="lane"><span class="clip data" data-from="2026-01" data-to="2026-05"></span></span></a>
+    <a class="track" href="research.html"><span class="track-label"><b>Bayesian network research</b><span>Baylor, May 2025 to Jan 2026</span></span><span class="lane"><span class="clip data" data-from="2025-05" data-to="2026-01"></span></span></a>
+    <a class="track" href="web.html"><span class="track-label"><b>Contract web development</b><span>2025 to present</span></span><span class="lane"><span class="clip" data-from="2025-01"></span></span></a>
+    <a class="track" href="sound.html"><span class="track-label"><b>Production team lead</b><span>Vertical Ministries, Jan 2025 to Jan 2026</span></span><span class="lane"><span class="clip" data-from="2025-01" data-to="2026-01"></span></span></a>
+    <a class="track" href="sound.html"><span class="track-label"><b>Contract live audio</b><span>2022 to present</span></span><span class="lane"><span class="clip" data-from="2022-01"></span></span></a>
+  </div>
+  <div class="axis"><span class="key"><span class="data"><i></i>Data and AI</span><span><i></i>Web and sound</span></span><span class="years" aria-hidden="true"></span></div>
+</section>
+
+<section class="wrap feature">
+  <div>
+    <h2>Routing patients to the right provider</h2>
+    <p>At Brado AI, a healthcare technology company, I work on the models behind provider routing and on tools the business uses.</p>
+    <a class="more" href="brado.html">Read the Brado work</a>
+  </div>
+  <ul class="results">
+    <li><h3>Routing model</h3><p>A 300-tree random forest that lifted Precision@5 by 23% over the baseline on low-volume procedure codes.</p></li>
+    <li><h3>Claims index</h3><p>205,000 raw cardiology rows matched to national provider IDs and mined for 762 association rules.</p></li>
+    <li><h3>Reporting tool</h3><p>One HTML file that turns NetSuite exports into income statements and balance sheets.</p></li>
+    <li><h3>Pricing app</h3><p>A pricing and ROI application on Azure, deployed through CI/CD.</p></li>
+  </ul>
+</section>
+
+<section class="wrap feature flip">
+  <div>
+    <h2>Turn one parameter and the network rewires</h2>
+    <p>My URSA-funded research tested beta-divergence as a scoring method for Bayesian networks. As β rises, the arcs a model selects can appear, vanish, or reverse. Try it.</p>
+    <a class="more" href="research.html">Read the research</a>
+  </div>
+  <figure class="sweep">
+  <div class="sweep-top">
+    <svg viewBox="0 0 380 275" aria-hidden="true"></svg>
+    <div>
+      <output>β = 0.4</output>
+      <p class="state" aria-live="polite"></p>
+      <input class="fader" type="range" min="0" max="10" step="1" value="4" aria-label="Beta value">
     </div>
-  </section>
+  </div>
+  <table class="sweep-grid" aria-label="Arc direction for each pair at each beta value"></table>
+  <figcaption>Results from my research poster, on data simulated from a published study of radicalization in British prisons. Between β = 0.4 and 0.5 the Religion and Nationality arc reverses.</figcaption>
+</figure>
+</section>
 
-  <section id="work">
-    <div class="wrap">
-      <div class="projects-head">
-        <span class="eyebrow reveal">What I do</span>
-        <h2 class="h2 reveal">Five things, one habit</h2>
-        <p class="reveal reveal-d1">Take the thing apart, find out what it's actually doing, then build something that holds up.</p>
-      </div>
-      <div class="bento">
+<section class="wrap feature">
+  <div>
+    <h2>Data you can stand inside</h2>
+    <p>Belonging turned 209 community responses and federal detention records into sound and a fabric triptych. I was one of seventeen people on the design team.</p>
+    <a class="more" href="belonging.html">See and hear Belonging</a>
+  </div>
+  <a href="belonging.html"><img src="assets/belonging/triptych.jpg" alt="Three tall patchwork fabric panels in gold, red and indigo, hung from a frame outdoors and joined by braided cords" width="1800" height="1200" loading="lazy"></a>
+</section>
 
-        <a class="tile tile-lg reveal" href="brado.html">
-          <div class="tile-art" aria-hidden="true">
-            <svg viewBox="0 0 560 400" preserveAspectRatio="xMidYMid slice" fill="none">
-              <g stroke="#8ab4f8" stroke-opacity=".34" stroke-width="1.6">
-                <path d="M124 200 L268 108"/><path d="M124 200 L268 168"/>
-                <path d="M124 200 L268 228"/><path d="M124 200 L268 288"/>
-                <path d="M292 108 L430 92"/><path d="M292 168 L430 152"/>
-                <path d="M292 228 L430 212"/><path d="M292 288 L430 272"/>
-              </g>
-              <rect x="94" y="180" width="40" height="40" rx="10" fill="#0e1116" stroke="#8ab4f8" stroke-opacity=".6" stroke-width="1.8"/>
-              <g fill="#0e1116" stroke="#8ab4f8" stroke-opacity=".55" stroke-width="1.7">
-                <rect x="268" y="92" width="26" height="32" rx="7"/>
-                <rect x="268" y="152" width="26" height="32" rx="7"/>
-                <rect x="268" y="212" width="26" height="32" rx="7"/>
-                <rect x="268" y="272" width="26" height="32" rx="7"/>
-              </g>
-              <g fill="#8ab4f8">
-                <rect x="430" y="84" width="86" height="16" rx="8" fill-opacity=".5"/>
-                <rect x="430" y="144" width="66" height="16" rx="8" fill-opacity=".36"/>
-                <rect x="430" y="204" width="48" height="16" rx="8" fill-opacity=".26"/>
-                <rect x="430" y="264" width="32" height="16" rx="8" fill-opacity=".18"/>
-              </g>
-            </svg>
-          </div>
-          <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <div class="tile-body">
-            <h3 class="h3">Machine Learning at Brado AI</h3>
-            <p>Provider classification and routing over real claims data, plus a financial reporting tool and a pricing app on Azure. Shipped, not prototyped.</p>
-            <div class="tile-tags"><span>Python</span><span>scikit-learn</span><span>Azure</span></div>
-          </div>
-        </a>
-
-        <a class="tile tile-md reveal reveal-d1" href="research.html">
-          <div class="tile-art" aria-hidden="true">
-            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" fill="none">
-              <g stroke="#8ab4f8" stroke-opacity=".38" stroke-width="1.6">
-                <path d="M118 96 L200 176"/><path d="M118 96 L74 214"/><path d="M290 78 L206 172"/>
-                <path d="M290 78 L336 178"/><path d="M200 180 L146 286"/><path d="M202 180 L258 282"/>
-                <path d="M74 220 L142 288"/><path d="M336 184 L266 282"/>
-              </g>
-              <g fill="#0e1116" stroke="#8ab4f8" stroke-opacity=".62" stroke-width="1.8">
-                <circle cx="118" cy="90" r="15"/><circle cx="290" cy="72" r="15"/>
-                <circle cx="201" cy="176" r="17"/><circle cx="70" cy="217" r="13"/>
-                <circle cx="340" cy="181" r="13"/><circle cx="144" cy="290" r="15"/>
-                <circle cx="261" cy="288" r="15"/>
-              </g>
-              <g fill="#8ab4f8" fill-opacity=".55">
-                <circle cx="201" cy="176" r="5"/><circle cx="118" cy="90" r="4"/><circle cx="290" cy="72" r="4"/>
-              </g>
-            </svg>
-          </div>
-          <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <div class="tile-body">
-            <h3 class="h3">Research</h3>
-            <p>Beta-divergence scoring for Bayesian networks and chain event graphs, funded by a URSA grant and packaged for CRAN.</p>
-            <div class="tile-tags"><span>R</span><span>bnlearn</span></div>
-          </div>
-        </a>
-
-        <a class="tile tile-4 reveal" href="web.html">
-          <div class="tile-art" aria-hidden="true">
-            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" fill="none">
-              <g stroke="#8ab4f8" stroke-opacity=".34" stroke-width="1.6">
-                <rect x="52" y="56" width="296" height="196" rx="10"/>
-                <path d="M52 92h296"/>
-              </g>
-              <g fill="#8ab4f8" fill-opacity=".45">
-                <circle cx="72" cy="74" r="4"/><circle cx="87" cy="74" r="4"/><circle cx="102" cy="74" r="4"/>
-              </g>
-              <g fill="#8ab4f8" fill-opacity=".22">
-                <rect x="72" y="112" width="122" height="10" rx="5"/>
-                <rect x="72" y="132" width="84" height="10" rx="5"/>
-                <rect x="72" y="164" width="62" height="20" rx="10" fill-opacity=".4"/>
-                <rect x="216" y="112" width="112" height="72" rx="8"/>
-                <rect x="72" y="206" width="80" height="28" rx="7"/>
-                <rect x="164" y="206" width="80" height="28" rx="7"/>
-                <rect x="256" y="206" width="72" height="28" rx="7"/>
-              </g>
-            </svg>
-          </div>
-          <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <div class="tile-body">
-            <h3 class="h3">Web Development</h3>
-            <p>Contract builds in Subsplash, WordPress, and Quarto, handed over so the team can keep running them.</p>
-          </div>
-        </a>
-
-        <a class="tile tile-4 reveal reveal-d1" href="sound.html">
-          <div class="tile-art" aria-hidden="true">
-            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" fill="none">
-              <g stroke="#8ab4f8" stroke-opacity=".3" stroke-width="1.5">
-                <path d="M64 78v148M112 78v148M160 78v148M208 78v148M256 78v148M304 78v148M352 78v148"/>
-              </g>
-              <g fill="#8ab4f8" fill-opacity=".5">
-                <rect x="56" y="150" width="16" height="7" rx="3.5"/>
-                <rect x="104" y="110" width="16" height="7" rx="3.5"/>
-                <rect x="152" y="176" width="16" height="7" rx="3.5"/>
-                <rect x="200" y="96" width="16" height="7" rx="3.5"/>
-                <rect x="248" y="160" width="16" height="7" rx="3.5"/>
-                <rect x="296" y="124" width="16" height="7" rx="3.5"/>
-                <rect x="344" y="186" width="16" height="7" rx="3.5"/>
-              </g>
-              <path d="M40 272q16-32 32 0t32 0q16-46 32 0t32 0q16-26 32 0t32 0q16-42 32 0t32 0q16-30 32 0t32 0"
-                    stroke="#8ab4f8" stroke-opacity=".4" stroke-width="1.8" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <div class="tile-body">
-            <h3 class="h3">Sound Production</h3>
-            <p>Contract front of house since 2022, for churches, conferences, and campus events across Waco.</p>
-          </div>
-        </a>
-
-        <a class="tile tile-4 reveal reveal-d2" href="projects.html">
-          <div class="tile-art" aria-hidden="true">
-            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" fill="none">
-              <g fill="#8ab4f8" fill-opacity=".26">
-                <rect x="52" y="196" width="32" height="72" rx="5"/>
-                <rect x="100" y="160" width="32" height="108" rx="5"/>
-                <rect x="148" y="116" width="32" height="152" rx="5" fill-opacity=".5"/>
-                <rect x="196" y="178" width="32" height="90" rx="5"/>
-                <rect x="244" y="142" width="32" height="126" rx="5"/>
-                <rect x="292" y="204" width="32" height="64" rx="5"/>
-              </g>
-              <path d="M68 188 L116 152 L164 108 L212 170 L260 134 L308 196"
-                    stroke="#8ab4f8" stroke-opacity=".55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              <g fill="#0e1116" stroke="#8ab4f8" stroke-opacity=".7" stroke-width="1.8">
-                <circle cx="164" cy="108" r="6"/><circle cx="308" cy="196" r="6"/>
-              </g>
-            </svg>
-          </div>
-          <span class="tile-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <div class="tile-body">
-            <h3 class="h3">Projects</h3>
-            <p>Belonging, a data and fiber art installation on immigration and detention in Waco. Plus the Baylor Faith Survey.</p>
-          </div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <div class="wrap">
-      <h2 class="h2 reveal" style="margin-bottom:36px">Where I've worked</h2>
-      <div class="exp-list">
-        <div class="exp-row reveal">
-          <span class="exp-when">May 2026 to Present</span>
-          <span class="exp-role"><b>AI Intern</b><span>Provider classification and routing models, a financial reporting tool, and a pricing app on Azure</span></span>
-          <span class="exp-org">Brado AI</span>
-        </div>
-        <div class="exp-row reveal reveal-d1">
-          <span class="exp-when">May 2025 to Jan 2026</span>
-          <span class="exp-role"><b>Undergraduate Researcher</b><span>Beta-divergence model selection for Bayesian networks, under the URSA Research Grant</span></span>
-          <span class="exp-org">Baylor University</span>
-        </div>
-        <div class="exp-row reveal reveal-d2">
-          <span class="exp-when">Jan 2025 to Jan 2026</span>
-          <span class="exp-role"><b>Production Team Lead</b><span>Led 10 volunteers running weekly events with over 500 attendees</span></span>
-          <span class="exp-org">Vertical Ministries</span>
-        </div>
-        <div class="exp-row reveal reveal-d3">
-          <span class="exp-when">2022 to Present</span>
-          <span class="exp-role"><b>Contract Audio Engineer</b><span>Live production for churches, conferences, and large campus events across Waco</span></span>
-          <span class="exp-org">Independent</span>
-        </div>
-      </div>
-      <p class="reveal reveal-d3" style="margin-top:28px">
-        <a class="btn btn-ghost" href="resume.html">Full résumé</a>
-      </p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap page-contact">
-      <span class="eyebrow reveal">Contact</span>
-      <h2 class="h2 reveal">Get in touch</h2>
-      <p class="lede reveal reveal-d1">A data science role, a website for your organization, or sound for an event. Any of those is a good reason to email.</p>
-      <div class="pc-grid reveal reveal-d2">
-        <div>
-          <span class="label">General</span>
-          <a href="mailto:roygcannedy@gmail.com">roygcannedy@gmail.com</a>
-        </div>
-        <div>
-          <span class="label">Web work</span>
-          <a href="mailto:roycannedywebdev@gmail.com">roycannedywebdev@gmail.com</a>
-        </div>
-        <div>
-          <span class="label">Academic</span>
-          <a href="mailto:roy_cannedy1@baylor.edu">roy_cannedy1@baylor.edu</a>
-        </div>
-        <div>
-          <span class="label">Elsewhere</span>
-          <a href="https://github.com/RoyCannedy" target="_blank" rel="noopener">GitHub</a>
-          <span style="opacity:.4;padding:0 6px">·</span>
-          <a href="https://www.linkedin.com/in/roy-cannedy" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="section wrap about">
+  <img src="assets/roy.jpg" alt="Roy Cannedy" width="1200" height="1200" loading="lazy">
+  <div>
+    <h2>Off the clock, I'm usually behind a mixing console</h2>
+    <p>I've run live audio since 2022 for churches, conferences, and campus events around Waco, and led a ten-person production team at Baylor's largest on-campus ministry. I also build websites for organizations.</p>
+    <p><a href="sound.html">Sound work</a> and <a href="web.html">web work</a></p>
+  </div>
+</section>
 </main>
 ```

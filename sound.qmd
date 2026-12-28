@@ -1,69 +1,27 @@
 ---
 title: "Sound Production"
 pagetitle: "Sound Production | Roy Cannedy"
-description: "Live audio engineering for churches, conferences, and campus events across Waco, Texas."
+description: "Contract live audio for churches, conferences, and campus events in Waco, Texas."
+image: assets/og.jpg
 format: html
 ---
 
 ```{=html}
-<main>
-  <section class="page-hero">
-    <div class="wrap">
-      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
-      <span class="eyebrow reveal">Contract Audio Engineering · 2022 to Present</span>
-      <h1 class="display reveal">Front of house, <em>load-in to load-out</em>.</h1>
-      <p class="lede reveal reveal-d1">Stage setup, live mixing, and teardown for churches, conferences, and campus events across Waco. DI boxes, XLR runs, consoles, monitors, and the part nobody sees: having it all working before doors.</p>
-      <div class="hero-ctas reveal reveal-d2" style="margin-top:28px">
-        <a class="btn btn-primary" href="mailto:roygcannedy@gmail.com">Email me about event production</a>
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:24px">
-    <div class="wrap">
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <h2 class="h2">Leading the room</h2>
-          <p>I have run contract live audio since 2022, for churches, conferences, and large campus events: stage setup through live mixing and teardown, coordinating logistics with production teams, volunteers, and event leaders.</p>
-          <p>For a year I also led the production team at Vertical Ministries, running a team of 10 volunteers and supporting weekly events with over 500 attendees, which meant training new members and making sure the handoff between people worked as well as the gear did.</p>
-          <div class="skills-tags">
-            <span>Live mixing</span><span>Console operation</span><span>Stage setup</span>
-            <span>Monitors</span><span>Signal flow</span><span>Team training</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <h2 class="h2">Where I've mixed</h2>
-        </div>
-        <ul class="credits" style="margin-top:26px">
-          <li class="reveal"><span class="c-name"><a href="https://www.fm72waco.com/" target="_blank" rel="noopener">FM72</a></span><span class="c-role">Production Intern, Tent Production</span></li>
-          <li class="reveal"><span class="c-name"><a href="https://www.verticalministries.net/" target="_blank" rel="noopener">Vertical Ministries</a></span><span class="c-role">Contracted Sound Engineering / Roadie</span></li>
-          <li class="reveal"><span class="c-name"><a href="https://harriscreek.org/" target="_blank" rel="noopener">Harris Creek Church</a></span><span class="c-role">Sound Engineering / Production</span></li>
-          <li class="reveal"><span class="c-name"><a href="https://www.harriscreek.org/youth" target="_blank" rel="noopener">Waco Weekender</a></span><span class="c-role">Contracted Sound Engineering</span></li>
-          <li class="reveal"><span class="c-name"><a href="https://www.kamplove.org/kamps/baylor-university" target="_blank" rel="noopener">Baylor Kamp Love</a></span><span class="c-role">Contracted Sound Engineering</span></li>
-          <li class="reveal"><span class="c-name"><a href="https://www.pathwaywaco.com/" target="_blank" rel="noopener">Pathway Waco</a></span><span class="c-role">Contracted Sound Engineering</span></li>
-          <li class="reveal"><span class="c-name"><a href="https://firstwaco.com/" target="_blank" rel="noopener">First Methodist Waco</a></span><span class="c-role">DNOW Event Sound</span></li>
-          <li class="reveal"><span class="c-name">Phi Chi at Baylor</span><span class="c-role">Contracted Sound Engineering</span></li>
-        </ul>
-      </div>
-
-      <div class="page-contact" style="padding-top:40px">
-        <div class="pc-grid reveal">
-          <div>
-            <span class="label">Book an event</span>
-            <a href="mailto:roygcannedy@gmail.com">roygcannedy@gmail.com</a>
-          </div>
-          <div>
-            <span class="label">Elsewhere</span>
-            <a href="https://www.linkedin.com/in/roy-cannedy" target="_blank" rel="noopener">LinkedIn</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
+<main id="main">
+<div class="wrap">
+<header class="page-head">
+  <h1>Live sound, from load-in to load-out</h1>
+  <p class="lede">Contract audio engineering for churches, conferences, and campus events around Waco since 2022: stage setup, live mixing, and teardown.</p>
+  <div class="actions"><a class="btn" href="mailto:roygcannedy@gmail.com">Email me about an event</a></div>
+</header>
+<section class="block">
+  <h2>Where I've worked</h2>
+  <div><ul class="credits"><li><a class="text" href="https://www.fm72waco.com/" target="_blank" rel="noopener">FM72</a><span>Production Intern, Tent Production</span></li><li><a class="text" href="https://www.verticalministries.net/" target="_blank" rel="noopener">Vertical Ministries</a><span>Production Team Lead, contracted sound</span></li><li><a class="text" href="https://harriscreek.org/" target="_blank" rel="noopener">Harris Creek Church</a><span>Sound Engineer Intern</span></li><li><a class="text" href="https://www.harriscreek.org/youth" target="_blank" rel="noopener">Waco Weekender</a><span>Contracted sound</span></li><li><a class="text" href="https://www.kamplove.org/kamps/baylor-university" target="_blank" rel="noopener">Baylor Kamp Love</a><span>Contracted sound</span></li><li><a class="text" href="https://www.pathwaywaco.com/" target="_blank" rel="noopener">Pathway Waco</a><span>Contracted sound</span></li><li><a class="text" href="https://firstwaco.com/" target="_blank" rel="noopener">First Methodist Waco</a><span>DNOW event sound</span></li><li>Phi Chi at Baylor<span>Contracted sound</span></li></ul></div>
+</section>
+<section class="block">
+  <h2>Leading a production team</h2>
+  <div><p>From January 2025 to January 2026 I led a ten-person volunteer production team at Vertical Ministries, the largest on-campus ministry at Baylor, supporting weekly events with over 500 attendees. That included training new members and running logistics.</p></div>
+</section>
+</div>
 </main>
 ```

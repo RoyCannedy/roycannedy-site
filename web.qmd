@@ -1,77 +1,31 @@
 ---
 title: "Web Development"
 pagetitle: "Web Development | Roy Cannedy"
-description: "Websites for organizations in Subsplash, WordPress, and Quarto, built so the team can maintain them."
+description: "Contract websites in Subsplash, WordPress, and Quarto, built so the team can maintain them."
+image: assets/og.jpg
 format: html
 ---
 
 ```{=html}
-<main>
-  <section class="page-hero">
-    <div class="wrap">
-      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
-      <span class="eyebrow reveal">Contract Web Development</span>
-      <h1 class="display reveal">Sites a team can <em>actually run</em>.</h1>
-      <p class="lede reveal reveal-d1">Most organizations don't need a bespoke stack. They need clear navigation, a content system someone non-technical can update on a Tuesday, and a handoff that doesn't leave them stranded. That's what I build.</p>
-      <div class="hero-ctas reveal reveal-d2" style="margin-top:28px">
-        <a class="btn btn-primary" href="mailto:roycannedywebdev@gmail.com">Email me about web work</a>
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:24px">
-    <div class="wrap">
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Subsplash</span>
-          <h2 class="h2">Vertical Ministries</h2>
-          <p>A full site rebuild for the largest student-led college ministry at Baylor, on contract since 2025. I implemented the brand kit as reusable CSS design tokens across the homepage, about, giving, and connect pages, so the look stays consistent wherever the team adds to it.</p>
-          <p>The mission statement gets its own scroll-driven section: the full statement lights from dark to warm gold as you scroll it, built in custom CSS with Roc Grotesk.</p>
-          <div class="skills-tags">
-            <span>Subsplash</span><span>CSS design tokens</span><span>Scroll-driven CSS</span><span>Brand kit</span>
-          </div>
-          <p style="margin-top:22px"><a class="btn btn-ghost" href="https://www.verticalministries.net/" target="_blank" rel="noopener">Visit the site</a></p>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">WordPress</span>
-          <h2 class="h2">TLPCA</h2>
-          <p>Ongoing management and updates of the organization's WordPress site: content changes, structural fixes, and keeping the thing healthy over time rather than shipping once and disappearing.</p>
-          <div class="skills-tags">
-            <span>WordPress</span><span>Ongoing maintenance</span><span>Content updates</span>
-          </div>
-          <p style="margin-top:22px"><a class="btn btn-ghost" href="https://tlpca.org/" target="_blank" rel="noopener">Visit the site</a></p>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Quarto</span>
-          <h2 class="h2">Data sites and reproducible reports</h2>
-          <p>Data-driven pages, reproducible reports, and project sites built in Quarto, where the analysis and the published page come from the same source and re-render on every push. This site is one of them: plain HTML and CSS on top of Quarto, deployed by GitHub Actions.</p>
-          <div class="skills-tags">
-            <span>Quarto</span><span>R</span><span>Python</span><span>GitHub Actions</span><span>GitHub Pages</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="page-contact" style="padding-top:40px">
-        <div class="pc-grid reveal">
-          <div>
-            <span class="label">Web work</span>
-            <a href="mailto:roycannedywebdev@gmail.com">roycannedywebdev@gmail.com</a>
-          </div>
-          <div>
-            <span class="label">Code</span>
-            <a href="https://github.com/RoyCannedy" target="_blank" rel="noopener">github.com/RoyCannedy</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
+<main id="main">
+<div class="wrap">
+<header class="page-head">
+  <h1>Websites a team can run without me</h1>
+  <p class="lede">I build and maintain sites for organizations, with clear navigation and content that non-technical people can update.</p>
+  <div class="actions"><a class="btn" href="mailto:roycannedywebdev@gmail.com">Email me about web work</a></div>
+</header>
+<section class="block">
+  <h2>Vertical Ministries</h2>
+  <div><p>A full rebuild on Subsplash, on contract since 2025. I turned the brand kit into reusable CSS design tokens across the homepage, about, giving, and connect pages.</p><p>The mission statement has its own scroll-driven section, lighting from dark to warm gold as you move down the page.</p><p class="stack"><b>Built with</b> Subsplash, custom CSS</p><a class="more" href="https://www.verticalministries.net/" target="_blank" rel="noopener">Visit verticalministries.net</a></div>
+</section>
+<section class="block">
+  <h2>TLPCA</h2>
+  <div><p>Ongoing management and updates of the organization's WordPress site.</p><a class="more" href="https://tlpca.org/" target="_blank" rel="noopener">Visit tlpca.org</a></div>
+</section>
+<section class="block">
+  <h2>Quarto sites and reports</h2>
+  <div><p>Data-driven pages and reproducible reports, where the analysis and the published page come from the same source. This site is one of them, deployed by GitHub Actions.</p></div>
+</section>
+</div>
 </main>
 ```

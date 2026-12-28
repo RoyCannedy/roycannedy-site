@@ -1,76 +1,51 @@
 ---
 title: "Research"
 pagetitle: "Research | Roy Cannedy"
-description: "Beta-divergence scoring for Bayesian networks and chain event graphs: URSA-funded undergraduate research at Baylor University, May 2025 to January 2026."
+description: "Beta-divergence scoring for Bayesian networks and chain event graphs: URSA-funded undergraduate research at Baylor University."
+image: assets/og.jpg
 format: html
 ---
 
 ```{=html}
-<main>
-  <section class="page-hero">
-    <div class="wrap">
-      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
-      <span class="eyebrow reveal">Research · May 2025 to Jan 2026</span>
-      <h1 class="display reveal">Scoring a network when the data <em>misbehaves</em>.</h1>
-      <p class="lede reveal reveal-d1">Standard Bayesian network structure learning scores candidate graphs with KL divergence. It works, until the data is sparse, imbalanced, or contaminated. I spent a year testing beta-divergence as the alternative, funded by a competitive URSA Research Grant at Baylor.</p>
+<main id="main">
+<div class="wrap">
+<header class="page-head">
+  <h1>Scoring a network when the data misbehaves</h1>
+  <p class="lede">Bayesian network structure is usually scored with KL divergence, which can be sensitive to outliers when the model is misspecified. I tested beta-divergence as an alternative.</p>
+  <div class="facts-line"><span><b>Funding</b> URSA Research Grant</span><span><b>When</b> May 2025 to Jan 2026</span><span><b>Where</b> Baylor University</span></div>
+</header>
+<section class="block">
+  <h2>What β does</h2>
+  <div><p>Beta-divergence adds one tuning parameter. At β = 0 it recovers the KL solution. As β increases, it controls how sensitive the score is to outliers, and the selected structure can change.</p><p>Move the fader to see which arcs were selected between three of the variables at each setting.</p></div>
+  <div class="full"><figure class="sweep">
+  <div class="sweep-top">
+    <svg viewBox="0 0 380 275" aria-hidden="true"></svg>
+    <div>
+      <output>β = 0.4</output>
+      <p class="state" aria-live="polite"></p>
+      <input class="fader" type="range" min="0" max="10" step="1" value="4" aria-label="Beta value">
     </div>
-  </section>
-
-  <section style="padding-top:24px">
-    <div class="wrap">
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <h2 class="h2">The question</h2>
-          <p>Bayesian networks and chain event graphs encode how variables depend on one another, and structure learning searches for the graph that best explains the data. Nearly all of that search is scored with KL divergence, which is efficient but unforgiving: a handful of contaminated observations can pull the selected structure somewhere it shouldn't go.</p>
-          <p>Beta-divergence introduces a tuning parameter, β, that trades a little efficiency for robustness. The open question is what that trade actually buys you on real, messy data, and where it starts to cost more than it returns.</p>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <h2 class="h2">What I built</h2>
-          <ul class="skill-list">
-            <li>Custom R functions implementing beta-divergence scoring inside the <strong>bnlearn</strong> framework, written to slot into the existing structure-learning API rather than sit beside it.</li>
-            <li>Validation against two real-world datasets, healthcare and radicalization, where sparsity and class imbalance are the norm rather than the exception.</li>
-            <li>Simulation sweeps across a range of β values to measure structural sensitivity and model robustness, documenting where edges appear, disappear, and reverse direction as β moves.</li>
-            <li>An open-source R package packaged for CRAN submission, with reproducible workflows and version control throughout.</li>
-          </ul>
-          <div class="skills-tags">
-            <span>R</span><span>bnlearn</span><span>Bayesian networks</span><span>Chain event graphs</span>
-            <span>Model selection</span><span>Simulation</span><span>LaTeX</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <h2 class="h2">Where it landed</h2>
-          <p>The findings went out as data visualizations and a Faculty Research Day poster at Baylor. The work ran alongside faculty mentors and peers: refining the research questions, troubleshooting code, and evaluating how the models actually performed.</p>
-        </div>
-        <div class="doc">
-          <div class="doc-label">
-            <span>Research poster: beta divergence</span>
-            <a href="assets/beta-divergence-poster.pdf" target="_blank" rel="noopener">Open PDF</a>
-          </div>
-          <iframe src="assets/beta-divergence-poster.pdf#toolbar=0&amp;view=FitH" style="height:560px" title="Beta divergence research poster" loading="lazy"></iframe>
-        </div>
-      </div>
-
-      <div class="page-contact" style="padding-top:40px">
-        <div class="pc-grid reveal">
-          <div>
-            <span class="label">Talk research</span>
-            <a href="mailto:roy_cannedy1@baylor.edu">roy_cannedy1@baylor.edu</a>
-          </div>
-          <div>
-            <span class="label">Code</span>
-            <a href="https://github.com/RoyCannedy" target="_blank" rel="noopener">github.com/RoyCannedy</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
+  </div>
+  <table class="sweep-grid" aria-label="Arc direction for each pair at each beta value"></table>
+  <figcaption>Results from my research poster, on data simulated from a published study of radicalization in British prisons. Between β = 0.4 and 0.5 the Religion and Nationality arc reverses.</figcaption>
+</figure></div>
+</section>
+<section class="block">
+  <h2>What I built</h2>
+  <div><ul class="bullets">
+<li>Custom R functions for beta-divergence scoring within the bnlearn framework.</li>
+<li>Validation on healthcare and radicalization datasets.</li>
+<li>Simulation sweeps across β values to measure structural sensitivity and robustness.</li>
+<li>An open-source R package, prepared for CRAN submission.</li>
+</ul><p class="stack"><b>Built with</b> R, bnlearn, LaTeX, Git</p></div>
+</section>
+<section class="block">
+  <h2>Where it landed</h2>
+  <div><p>I presented the findings as a Faculty Research Day poster. Credited on it with me: Dr. Rachel Wilkerson (Baylor), Professor Jim Smith (Warwick), and Dr. Jack Jewson (Monash).</p><figure class="fig poster">
+  <button class="zoom" type="button"><img src="assets/beta-divergence-poster.jpg" alt="Research poster titled Beta Divergence for Model Selection in Bayesian Networks, with network diagrams at beta 0.4 and 0.5 and a table of arc directions" width="1600" height="2189" loading="lazy"></button>
+  <figcaption>The research poster. <a class="more" style="margin:0" href="assets/beta-divergence-poster.pdf" target="_blank" rel="noopener">Open the PDF</a></figcaption>
+</figure></div>
+</section>
+</div>
 </main>
 ```

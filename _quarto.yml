@@ -9,10 +9,13 @@ project:
 
 website:
   title: "Roy Cannedy"
-  description: "Roy Cannedy, Data Science student at Baylor. Research, web development, analytics, and live sound production."
+  site-url: https://roycannedy.github.io/roycannedy-site/
+  image: assets/og.jpg
+  description: "Roy Cannedy, Data Science student at Baylor. AI, statistical research, and data tools."
   favicon: favicon.svg
   open-graph: true
-  twitter-card: true
+  twitter-card:
+    card-style: summary_large_image
 
 format:
   html:
@@ -25,9 +28,9 @@ format:
     anchor-sections: false
     include-in-header:
       - text: |
-          <meta name="theme-color" content="#0e1116">
-          <link rel="preload" href="fonts/fraunces-700-italic.woff2" as="font" type="font/woff2" crossorigin>
-          <link rel="preload" href="fonts/satoshi-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+          <meta name="theme-color" content="#12110f">
+          <script>document.documentElement.classList.add('js')</script>
+          <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     include-before-body:
       - _includes/nav.html
     include-after-body:

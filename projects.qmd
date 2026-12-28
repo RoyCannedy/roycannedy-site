@@ -1,94 +1,50 @@
 ---
 title: "Projects"
 pagetitle: "Projects | Roy Cannedy"
-description: "Beta-divergence model selection for Bayesian networks, Belonging, an interdisciplinary data and fiber art project on immigration and detention in Waco, and the Baylor Faith Survey."
+description: "Beta-divergence model selection, Belonging, and the Baylor Faith Survey."
+image: assets/og.jpg
 format: html
 ---
 
 ```{=html}
-<main>
-  <section class="page-hero">
-    <div class="wrap">
-      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
-      <span class="eyebrow reveal">Projects</span>
-      <h1 class="display reveal">Data, <em>told as a story</em>.</h1>
-      <p class="lede reveal reveal-d1">A table of responses tells you almost nothing at a glance. These projects put the same records into a form you can actually move through: a score you read, a walkthrough you scroll, a composition you hear, a panel you stand in front of.</p>
+<main id="main">
+<div class="wrap">
+<header class="page-head">
+  <h1>Projects</h1>
+  <p class="lede">Three ways of getting an answer out of data: a statistical method, an installation, and an interactive story.</p>
+</header>
+<section class="block">
+  <h2>Beta-divergence model selection</h2>
+  <div><p>An alternative way to score Bayesian networks, built in R on an URSA Research Grant. Move the fader to see the selected arcs change.</p><a class="more" href="research.html">Read the research</a></div>
+  <div class="full"><figure class="sweep">
+  <div class="sweep-top">
+    <svg viewBox="0 0 380 275" aria-hidden="true"></svg>
+    <div>
+      <output>β = 0.4</output>
+      <p class="state" aria-live="polite"></p>
+      <input class="fader" type="range" min="0" max="10" step="1" value="4" aria-label="Beta value">
     </div>
-  </section>
-
-  <section style="padding-top:24px">
-    <div class="wrap">
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Baylor University · May 2025 to Jan 2026 · URSA Research Grant</span>
-          <h2 class="h2">Beta-divergence model selection</h2>
-          <p>Bayesian network structure learning scores candidate graphs with KL divergence, which is efficient but unforgiving: a handful of contaminated observations can pull the selected structure somewhere it should not go. I spent a year testing beta-divergence as the alternative, on a competitive URSA Research Grant.</p>
-          <p>That meant custom R functions implementing beta-divergence scoring inside the <strong>bnlearn</strong> framework, validation against two real-world datasets where sparsity and class imbalance are the norm, and simulation sweeps across a range of β values to measure structural sensitivity and model robustness. The package is written up for CRAN submission, and the findings went out as a Faculty Research Day poster.</p>
-          <div class="skills-tags">
-            <span>R</span><span>bnlearn</span><span>Bayesian networks</span><span>Chain event graphs</span>
-            <span>Model selection</span><span>Simulation</span><span>LaTeX</span>
-          </div>
-          <p style="margin-top:22px"><a class="btn btn-ghost" href="research.html">More on the research</a></p>
-        </div>
-        <div class="doc">
-          <div class="doc-label">
-            <span>Faculty Research Day poster, with the simulation results</span>
-            <a href="assets/beta-divergence-poster.pdf" target="_blank" rel="noopener">Open PDF</a>
-          </div>
-          <iframe src="assets/beta-divergence-poster.pdf#toolbar=0&amp;view=FitH" style="height:620px" title="Beta divergence research poster" loading="lazy"></iframe>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Baylor University · Spring 2026</span>
-          <h2 class="h2">Belonging // Pertenencia</h2>
-          <p>An interdisciplinary data and fiber art project made by Baylor students from Data Science, Theatre Arts, and the Department of Art and Art History. It creates space for civic dialogue about immigration and detention, and holds vigil for who and what has been lost in Waco. We gathered 209 community responses to the question "who have borders separated you from?", worked from ICE detention records obtained by FOIA request, and visualized both in sound and in fiber. I was one of seventeen on the design team.</p>
-          <div class="skills-tags">
-            <span>Python</span><span>pandas</span><span>MIDIUtil</span><span>Sonification</span><span>FOIA records</span><span>Fiber art</span>
-          </div>
-          <p style="margin-top:22px">
-            <a class="btn btn-primary" href="belonging.html">Read the full project</a>
-          </p>
-        </div>
-        <figure class="fig reveal" data-zoom>
-          <img src="assets/belonging/triptych.jpg" alt="The Belonging triptych installed outdoors: three tall fabric panels, one gold and covered in printed flowers, one indigo, one in warm reds, hung side by side from a frame" width="1800" height="1200" loading="lazy">
-          <figcaption>The finished triptych. Each flower stands for five detention stays, and the flower type encodes citizenship country.</figcaption>
-        </figure>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <h2 class="h2">Baylor Faith Survey</h2>
-          <p><strong>With Elijah Kelley.</strong> A scrollytelling walkthrough of survey responses from Baylor students involved in college ministries, showing patterns in mentorship, faith struggles, community, and growth. Each section pairs one question with the chart that answers it, so the reader moves through the findings in the order that makes them make sense.</p>
-          <div class="skills-tags">
-            <span>R</span><span>Quarto</span><span>Data visualization</span><span>Scrollytelling</span><span>Survey analysis</span>
-          </div>
-        </div>
-        <div class="doc">
-          <div class="doc-label">
-            <span>Interactive, best viewed full screen</span>
-            <a href="assets/baylor-faith-survey.html" target="_blank" rel="noopener">Open full screen</a>
-          </div>
-          <iframe src="assets/baylor-faith-survey.html" style="height:680px" title="Baylor Faith Survey" loading="lazy"></iframe>
-        </div>
-      </div>
-
-      <div class="page-contact" style="padding-top:40px">
-        <div class="pc-grid reveal">
-          <div>
-            <span class="label">More code</span>
-            <a href="https://github.com/RoyCannedy" target="_blank" rel="noopener">github.com/RoyCannedy</a>
-          </div>
-          <div>
-            <span class="label">Get in touch</span>
-            <a href="mailto:roygcannedy@gmail.com">roygcannedy@gmail.com</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
+  </div>
+  <table class="sweep-grid" aria-label="Arc direction for each pair at each beta value"></table>
+  <figcaption>Results from my research poster, on data simulated from a published study of radicalization in British prisons. Between β = 0.4 and 0.5 the Religion and Nationality arc reverses.</figcaption>
+</figure></div>
+</section>
+<section class="block">
+  <h2>Belonging // Pertenencia</h2>
+  <div><p>Community responses and federal detention records, turned into sound and a fabric triptych with a seventeen-person design team.</p><a class="more" href="belonging.html">See and hear Belonging</a></div>
+  <div class="full"><div class="fig-duo"><figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/triptych.jpg" alt="The three Belonging panels hung from a frame outdoors" width="1800" height="1200" loading="lazy"></button>
+  <figcaption>The finished triptych.</figcaption>
+</figure><figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/viewer.jpg" alt="A person standing beside a red patchwork panel indoors" width="1600" height="1067" loading="lazy"></button>
+  <figcaption>Installed indoors.</figcaption>
+</figure></div></div>
+</section>
+<section class="block">
+  <h2>Baylor Faith Survey</h2>
+  <div><p>With Elijah Kelley. A scroll-through story built from survey responses by Baylor students in college ministries, covering mentorship, faith struggles, community, and growth.</p><a class="more" href="assets/baylor-faith-survey.html" target="_blank" rel="noopener">Open full screen</a></div>
+  <div class="full"><iframe class="embed" src="assets/baylor-faith-survey.html" title="Baylor Faith Survey" loading="lazy"></iframe></div>
+</section>
+</div>
 </main>
 ```

@@ -7,30 +7,18 @@ research, web development, and live sound production.
 
 ## Pages
 
-| Page | Source | What's on it |
-|---|---|---|
-| Home | `index.qmd` | Hero, facts strip, four bento tiles, experience rows, contact |
-| Résumé | `resume.qmd` | Full résumé content, scroll timeline, skills, embedded PDF |
-| Research | `research.qmd` | Beta-divergence scoring, poster PDF |
-| Web | `web.qmd` | Vertical Ministries, TLPCA, Quarto work |
-| Sound | `sound.qmd` | Production credits |
-| Projects | `projects.qmd` | Baylor Faith Survey, research link |
-
-Nav and footer are shared includes in `_includes/`, pulled in by
-`include-before-body` / `include-after-body` in `_quarto.yml`.
+`index`, `brado`, `research`, `projects`, `belonging`, `web`, `sound`, `resume`, and `404`, each a
+`.qmd` with a raw HTML body. Nav and footer are shared includes in `_includes/`.
 
 ## Design
 
-Plain HTML and CSS on top of Quarto, with no build step beyond `quarto render`
-no runtime dependencies. Fonts (Fraunces + Satoshi) and every asset are
-self-hosted, so nothing is fetched from a third party.
+"Signal": one typeface (Archivo, self-hosted), warm near-black, one amber accent. Amber marks
+data, live controls, and links. `styles.css` holds the whole system and `js/main.js` the interactive parts:
 
-The design system is ported from the Victoria Haynes portfolio's classic
-layout, repainted on a dark slate palette with a single blue accent.
-Shape rule: buttons and tags are pills, cards and media are 14px.
-Motion is a session-gated preloader, a typewriter headline, scroll reveals,
-and a scroll-driven timeline on the résumé page, all disabled under
-`prefers-reduced-motion`.
+- Home chart: simulated points with a live Gaussian kernel smoother
+- Home timeline: set each `.clip` with `data-from` and `data-to` (leave `data-to` off for ongoing work)
+- Beta sweep: arc directions transcribed from the research poster
+- Belonging player: a one-minute excerpt of the sonification
 
 ## Editing
 

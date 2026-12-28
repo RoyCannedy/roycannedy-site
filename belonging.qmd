@@ -1,174 +1,68 @@
 ---
 title: "Belonging"
 pagetitle: "Belonging // Pertenencia | Roy Cannedy"
-description: "An interdisciplinary data and fiber art project at Baylor University holding vigil for immigration and detention in Waco: 209 community responses, FOIA'd ICE records, a sonification, and a fiber triptych."
+description: "A data and fiber art project about immigration and detention in Waco: 209 community responses, federal detention records, a sonification, and a fabric triptych."
+image: assets/belonging/triptych.jpg
 format: html
 ---
 
 ```{=html}
-<main>
-  <section class="page-hero">
-    <div class="wrap">
-      <a class="back-link" href="projects.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to projects</a>
-      <span class="eyebrow reveal">Belonging // Pertenencia · Baylor University · Spring 2026</span>
-      <h1 class="display reveal">Data you can <em>stand inside</em>.</h1>
-      <p class="lede reveal reveal-d1">Belonging is an interdisciplinary data and fiber art project made by Baylor students from Data Science, Theatre Arts, and the Department of Art and Art History. It creates space for civic dialogue about immigration and detention, and holds vigil for who and what has been lost in Waco in recent years. I was one of seventeen on the design team.</p>
-      <div class="hero-ctas reveal reveal-d2" style="margin-top:28px">
-        <a class="btn btn-primary" href="https://fiber-belonging.netlify.app/" target="_blank" rel="noopener">Visit the project site</a>
-      </div>
-      <figure class="fig reveal reveal-d2" data-zoom>
-        <img src="assets/belonging/triptych.jpg" alt="The Belonging triptych installed outdoors: three tall fabric panels, one gold and covered in printed flowers, one indigo, one in warm reds, hung side by side from a frame" width="1800" height="1200" loading="eager">
-        <figcaption>The triptych: three panels linked by common threads, standing as a three-dimensional Venn diagram.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section style="padding-top:24px">
-    <div class="wrap">
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">The work</span>
-          <h2 class="h2">A triptych, and a Venn diagram you can walk around</h2>
-          <p>The installation is a triptych: three panels linked by common threads, built so the whole thing reads as a three-dimensional Venn diagram. It follows a workshop led at Baylor by Jose Duarte. Students collected the data, then visualized it twice over, once in sound and once in fiber, so the same records could be read by ear and by eye.</p>
-          <p>Nothing about it is abstract for the people involved. It is a record of a specific community over a specific few years, made by that community.</p>
-          <div class="skills-tags">
-            <span>Civic data</span><span>Data visualization</span><span>Sonification</span><span>Fiber art</span><span>Interdisciplinary</span>
-          </div>
-        </div>
-        <div class="fig-duo reveal">
-          <figure data-zoom>
-            <img src="assets/belonging/trees.jpg" alt="The triptych outdoors among trees, sunlight coming through the fabric panels" width="1700" height="1133" loading="lazy">
-            <figcaption>Installed outdoors, the panels read differently with light behind them.</figcaption>
-          </figure>
-          <figure data-zoom>
-            <img src="assets/belonging/viewer.jpg" alt="A visitor standing in front of one of the panels indoors, giving a sense of its full height" width="1600" height="1067" loading="lazy">
-            <figcaption>Indoors, at the scale of a person standing in front of it.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Civic data</span>
-          <h2 class="h2">"Who have borders separated you from?"</h2>
-          <p>We asked that question at two places in Waco: the La Salle flea market and the South Waco farmers market. Participants answered by placing a sticky dot on a Venn diagram, sorting the answer into friends, family, or community. We gathered 209 responses across a wide range of ages and backgrounds.</p>
-          <p>The Venn diagram people filled in at a folding table is the same shape the finished triptych takes. The instrument and the artwork are the same object.</p>
-          <div class="skills-tags">
-            <span>Field collection</span><span>Survey design</span><span>209 responses</span>
-          </div>
-        </div>
-        <div class="fig-duo reveal">
-          <figure data-zoom>
-            <img src="assets/belonging/layout.jpg" alt="Students kneeling on the floor of a studio, arranging dyed and printed fabric squares into a grid" width="1600" height="1067" loading="lazy">
-            <figcaption>Laying the squares out in the studio before they were joined.</figcaption>
-          </figure>
-          <figure data-zoom>
-            <img src="assets/belonging/squares.jpg" alt="A large grid of dyed fabric squares in gold, indigo, and white spread across the floor" width="1600" height="1067" loading="lazy">
-            <figcaption>Every square was dyed and printed by hand.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Detention records</span>
-          <h2 class="h2">What the government would release</h2>
-          <p>Alongside the community responses we worked from federal records: Immigration and Customs Enforcement data obtained by Freedom of Information Act request through the Deportation Data Project. We filtered the detention records to exclude McLennan County Courthouse stays, keeping citizenship, case status, and the age of people who had been detained.</p>
-          <p>Those two sources do different jobs. One says what separation feels like from the inside. The other counts it.</p>
-          <div class="skills-tags">
-            <span>FOIA records</span><span>Deportation Data Project</span><span>Data cleaning</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Sonification</span>
-          <h2 class="h2">One note per person</h2>
-          <p>The detention records became a MIDI composition, built in Python with pandas, numpy, matplotlib, and MIDIUtil. We computed each detention length from its booking timestamps, cleaned it, then scaled it with a log(1 + x) transform so a handful of very long stays could not drown out everything else.</p>
-          <p>Every detained person is one note. The scaled duration drives three things at once: pitch, so a longer detention sounds lower; volume, so it sounds louder; and note length, so it sustains. The notes enter in dataset order and are constrained to a C major scale across several octaves, which holds the piece together harmonically without smoothing the disparities out. You hear the shape of the data as tone, intensity, and duration rather than reading it off an axis.</p>
-          <div class="skills-tags">
-            <span>Python</span><span>pandas</span><span>numpy</span><span>MIDIUtil</span><span>MIDI</span>
-          </div>
-        </div>
-        <figure class="fig fig-plot reveal" data-zoom>
-          <img src="assets/belonging/sonification-plot.png" alt="Scatter plot titled People vs Scaled Detention Length, showing roughly 1,700 points with scaled detention length on the vertical axis and person index on the horizontal axis, dense along the bottom and scattered upward" width="640" height="480" loading="lazy">
-          <figcaption>Every point is one person, and one note. The dense band along the bottom is short stays; the scatter above it is what the log transform keeps audible instead of letting it swamp the piece.</figcaption>
-        </figure>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Fiber</span>
-          <h2 class="h2">Five stays to a flower</h2>
-          <p>The same records are stitched into the panels. Each flower on the outside of a panel stands for five detention stays, and the type of flower encodes the citizenship country of the people it represents. Put next to the community responses, the two datasets make what the team called a more robust image of our community.</p>
-          <p>The panels were sewn by many more hands than made the data. That was the point.</p>
-          <div class="skills-tags">
-            <span>Encoding</span><span>Fiber surface design</span><span>Community fabrication</span>
-          </div>
-        </div>
-        <figure class="fig reveal" data-zoom>
-          <img src="assets/belonging/flowers.jpg" alt="Close view of the panel surface: printed flowers in pink, blue, purple, and orange scattered across a grid of pale dyed squares" width="1600" height="1067" loading="lazy">
-          <figcaption>Each flower stands for five detention stays, and the type of flower encodes the citizenship country of the people it represents.</figcaption>
-        </figure>
-        <div class="fig-duo reveal">
-          <figure data-zoom>
-            <img src="assets/belonging/indigo.jpg" alt="Detail of the indigo panel, deep blue squares with pale resist-dyed patterns and a dark red flower" width="1600" height="1067" loading="lazy">
-            <figcaption>The indigo panel.</figcaption>
-          </figure>
-          <figure data-zoom>
-            <img src="assets/belonging/detail.jpg" alt="Close detail of the gold panel edge with a braided cord threaded through it" width="1600" height="1067" loading="lazy">
-            <figcaption>The common threads that tie the three panels together.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <div class="case-full reveal">
-        <div class="case-copy">
-          <span class="eyebrow">Credits</span>
-          <h2 class="h2">Made by and for the community</h2>
-          <p><strong>Design team.</strong></p>
-          <ul class="names">
-            <li>Roy Cannedy</li><li>Arielle Cook</li><li>Anika Dachiraju</li><li>Sierra Dobbs</li>
-            <li>Jaymee Enriquez</li><li>Aiden Gilley</li><li>Karen Koyama</li><li>Tina Linville, MFA</li>
-            <li>Sarah Mosher, MFA</li><li>Briana Newman</li><li>Nick Rhea</li><li>Sri Manjusha Tella</li>
-            <li>Caroline Wells</li><li>Rachel Wilkerson, PhD</li><li>Ivy Yeung</li><li>Robert Yi</li><li>Joseph Yu</li>
-          </ul>
-          <p style="margin-top:26px"><strong>Community sewing support.</strong></p>
-          <ul class="names">
-            <li>Julian Ayala</li><li>Natalia Bricio Camacho</li><li>Jessie Carver</li><li>Aarav Dachiraju</li>
-            <li>Mito Diaz-Espinoza, PhD</li><li>Margaret Dickson</li><li>Lauren Fischbacher</li><li>Anna Harrison</li>
-            <li>Calvin Harrison</li><li>Deshauna Hollie</li><li>Ivy Orr Hamerly</li><li>Claire Kniss</li>
-            <li>Emily Knighton</li><li>Lakshmi Kosuri</li><li>Rocio Ramirez Landoll</li><li>Pedro Leonardo</li>
-            <li>Charles Mosher</li><li>Ellen Mote</li><li>Sloane Mote</li><li>Murphy</li>
-            <li>Georgie Patterson</li><li>Jasper Patterson</li><li>Tabitha Patterson</li><li>Lori Reid</li>
-            <li>Andres Trevino</li><li>Susan Wells</li><li>Ellen Wilkerson</li><li>Heather Yeung</li>
-            <li>Ariana Zhuri</li><li>Bianca Zaloumis</li>
-          </ul>
-          <p style="margin-top:26px">Following a workshop led at Baylor by Jose Duarte. Full credits, including faculty, community organizations, and documentation, are on the project site.</p>
-          <p style="margin-top:22px"><a class="btn btn-ghost" href="https://fiber-belonging.netlify.app/" target="_blank" rel="noopener">fiber-belonging.netlify.app</a></p>
-        </div>
-        <figure class="fig reveal" data-zoom>
-          <img src="assets/belonging/team.jpg" alt="The Belonging team gathered in front of the installed panels" width="1600" height="1067" loading="lazy">
-          <figcaption>Photographs from the project, by Justin Demsky and the project team.</figcaption>
-        </figure>
-      </div>
-
-      <div class="page-contact" style="padding-top:40px">
-        <div class="pc-grid reveal">
-          <div>
-            <span class="label">Ask about the project</span>
-            <a href="mailto:roygcannedy@gmail.com">roygcannedy@gmail.com</a>
-          </div>
-          <div>
-            <span class="label">More projects</span>
-            <a href="projects.html">Projects</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
+<main id="main">
+<div class="wrap">
+<header class="page-head">
+  <h1>Data you can stand inside</h1>
+  <p class="lede">Belonging is a data and fiber art project by Baylor students from Data Science, Theatre Arts, and Art and Art History. It makes space for dialogue about immigration and detention, and holds vigil for who and what has been lost in Waco.</p>
+  <div class="facts-line"><span><b>Role</b> Design team, one of seventeen</span><span><b>When</b> Spring 2026</span></div>
+  <div class="actions"><a class="btn" href="https://fiber-belonging.netlify.app/" target="_blank" rel="noopener">Visit the project site</a></div>
+</header>
+<figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/triptych.jpg" alt="Three tall patchwork fabric panels in gold, red and indigo, hung from a frame outdoors and joined by braided cords" width="1800" height="1200"></button>
+  <figcaption>The triptych: three panels linked by common threads, forming a three-dimensional Venn diagram.</figcaption>
+</figure><section class="block">
+  <h2>"Who have borders separated you from?"</h2>
+  <div><p>The team asked that question at the La Salle flea market and the South Waco farmers market. People answered by placing sticky dots on a Venn diagram of friends, family, and community. It gathered 209 responses.</p></div>
+  <div class="full"><div class="fig-duo"><figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/layout.jpg" alt="Students arranging dyed fabric squares on a studio table" width="1600" height="1067" loading="lazy"></button>
+  <figcaption>Arranging squares in the studio.</figcaption>
+</figure><figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/squares.jpg" alt="A grid of blue and yellow dyed fabric squares laid out on a table" width="1600" height="1067" loading="lazy"></button>
+  <figcaption>The panels before they were joined.</figcaption>
+</figure></div></div>
+</section>
+<section class="block">
+  <h2>Detention records</h2>
+  <div><p>The second dataset is Immigration and Customs Enforcement records, obtained by Freedom of Information Act request through the Deportation Data Project. The team filtered out McLennan County Courthouse stays and kept citizenship, case status, and age.</p></div>
+</section>
+<section class="block">
+  <h2>One note per person</h2>
+  <div><p>Each detained person is one note. A longer detention sounds lower, louder, and more sustained. Durations were log scaled so a few very long stays would not dominate, and the notes were held to a C major scale.</p><p class="stack"><b>Built with</b> Python, pandas, NumPy, MIDIUtil</p></div>
+  <div class="full"><div class="player"><button type="button">Play</button><canvas role="img" aria-label="Waveform of the excerpt"></canvas><span class="time small">0:00 / 1:00</span><audio src="assets/belonging/sonification-excerpt.m4a" preload="none" controls></audio></div><p class="note">The first minute of the slow version, which runs 87 minutes in full on the project site.</p><figure class="fig plot">
+  <button class="zoom" type="button"><img src="assets/belonging/sonification-plot.png" alt="Scatter plot of scaled detention length for each person, dense near zero and spread upward" width="640" height="480" loading="lazy"></button>
+  <figcaption>Scaled detention length for each person in the dataset.</figcaption>
+</figure></div>
+</section>
+<section class="block">
+  <h2>Five stays to a flower</h2>
+  <div><p>Each flower on the outside of a panel represents five detention stays. The type of flower represents the country of citizenship.</p></div>
+  <div class="full"><figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/trees.jpg" alt="The gold flower-covered panel hanging among trees, with the red and indigo panels behind it" width="1700" height="1133" loading="lazy"></button>
+  <figcaption>The panels installed outdoors.</figcaption>
+</figure><div class="fig-duo"><figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/indigo.jpg" alt="Light coming through indigo squares and a dark red printed flower" width="1600" height="1067" loading="lazy"></button>
+  <figcaption>The indigo panel, backlit.</figcaption>
+</figure><figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/flowers.jpg" alt="Close view of printed flowers over dyed squares" width="1600" height="1067" loading="lazy"></button>
+  <figcaption>Printed flowers over dyed squares.</figcaption>
+</figure></div></div>
+</section>
+<section class="block">
+  <h2>Who made it</h2>
+  <div><h3>Design team</h3><p class="names">Roy Cannedy, Arielle Cook, Anika Dachiraju, Sierra Dobbs, Jaymee Enriquez, Aiden Gilley, Karen Koyama, Tina Linville (MFA), Sarah Mosher (MFA), Briana Newman, Nick Rhea, Sri Manjusha Tella, Caroline Wells, Rachel Wilkerson (PhD), Ivy Yeung, Robert Yi, Joseph Yu</p><h3>Community sewing support</h3><p class="names">Julian Ayala, Natalia Bricio Camacho, Jessie Carver, Aarav Dachiraju, Mito Diaz-Espinoza (PhD), Margaret Dickson, Lauren Fischbacher, Anna Harrison, Calvin Harrison, Deshauna Hollie, Ivy Orr Hamerly, Claire Kniss, Emily Knighton, Lakshmi Kosuri, Rocio Ramirez Landoll, Pedro Leonardo, Charles Mosher, Ellen Mote, Sloane Mote, Murphy, Georgie Patterson, Jasper Patterson, Tabitha Patterson, Lori Reid, Andres Trevino, Susan Wells, Ellen Wilkerson, Heather Yeung, Ariana Zhuri, Bianca Zaloumis</p><p style="margin-top:28px">The project followed a workshop led at Baylor by Jose Duarte. Full credits are on the <a href="https://fiber-belonging.netlify.app/people.html" target="_blank" rel="noopener">project site</a>.</p></div>
+  <div class="full"><figure class="fig">
+  <button class="zoom" type="button"><img src="assets/belonging/team.jpg" alt="A group of people standing in front of the installed panels" width="1600" height="1067" loading="lazy"></button>
+  <figcaption>Photographs by Justin Demsky and the project team.</figcaption>
+</figure></div>
+</section>
+</div>
 </main>
 ```

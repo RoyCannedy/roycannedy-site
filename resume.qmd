@@ -1,204 +1,39 @@
 ---
 title: "Résumé"
 pagetitle: "Résumé | Roy Cannedy"
-description: "Education, experience, contract work, projects, and technical skills for Roy Cannedy, B.S. Data Science, Baylor University."
+description: "Education, experience, projects, and technical skills for Roy Cannedy, B.S. Data Science, Baylor University."
+image: assets/og.jpg
 format: html
 ---
 
 ```{=html}
-<main>
-  <section class="page-hero">
-    <div class="wrap">
-      <a class="back-link" href="index.html"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true"><path d="M6 1L1 6l5 5M1 6h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to home</a>
-      <div class="res-hero">
-        <div>
-          <span class="eyebrow reveal">Résumé</span>
-          <h1 class="display reveal">Data science, <em>on paper</em>.</h1>
-          <p class="lede reveal reveal-d1">Data Science candidate at Baylor University, graduating May 2027, with hands-on experience building and shipping machine learning systems and data tools in a healthcare technology setting. Python, R, and SQL for classification, model selection, and large-scale data analysis, with a track record of taking projects from raw data to production.</p>
-          <div class="hero-ctas reveal reveal-d2" style="margin-top:28px">
-            <a class="btn btn-primary" href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener">Download PDF</a>
-            <a class="btn btn-ghost" href="assets/roy-cannedy-resume-detailed.pdf" target="_blank" rel="noopener">Detailed version</a>
-          </div>
-        </div>
-        <figure class="resume-mini reveal reveal-d1">
-          <a href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener" aria-label="Open the résumé PDF">
-            <div class="sheet" aria-hidden="true">
-              <i class="t"></i><i class="s"></i><i class="m"></i>
-              <i class="h"></i><i class="s"></i><i class="m"></i><i class="s"></i>
-              <i class="h"></i><i class="s"></i><i class="m"></i><i class="s"></i><i class="m"></i>
-              <i class="h"></i><i class="s"></i><i class="m"></i>
-            </div>
-          </a>
-          <figcaption>One page, PDF</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:56px">
-    <div class="wrap">
-      <div class="season-h reveal"><h2>Education</h2></div>
-      <div class="res-entry reveal">
-        <div class="res-when">May 2027 (expected)</div>
-        <div class="res-body">
-          <h3 class="h3">B.S. Data Science</h3>
-          <span class="org">Baylor University, Waco TX · Minor in Business · GPA 3.58</span>
-          <ul>
-            <li>Relevant coursework: machine learning, big data, computational methods, cloud computing, databases, algorithms and data structures, linear algebra, probability and statistics, visualization.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="season-h reveal"><h2>Experience</h2></div>
-      <div class="tl">
-
-        <div class="tl-item res-entry">
-          <span class="tl-node" aria-hidden="true"></span>
-          <div class="res-when">May 2026 to Present</div>
-          <div class="res-body">
-            <h3 class="h3">AI Intern</h3>
-            <span class="org">Brado AI, St. Louis MO (Remote)</span>
-            <ul>
-              <li>Built a logistic regression model classifying healthcare providers as evaluators or proceduralists across 15 medical specialties at 77% accuracy, feeding the company's precision navigation routing algorithm.</li>
-              <li>Engineered a claims index from a raw 205,000-row cardiology dataset, resolving provider names to National Provider Identifiers, computing monthly CPT and ICD share fractions, and mining 762 ICD-to-CPT association rules with cold-start handling for new providers.</li>
-              <li>Trained a random forest routing model (300 trees) that delivered a 23% relative lift in Precision@5 for low-volume procedure codes over the centroid baseline, shipped as production YAML lookup files with hierarchical fallback logic.</li>
-              <li>Diagnosed a case-folding bug that was silently duplicating diagnosis code keys and corrected the output to a validated 16,040-entry dataset.</li>
-              <li>Designed and shipped a single-file HTML and JavaScript financial reporting tool (SheetJS) converting NetSuite trial balance exports into income statements and balance sheets, verified line for line against production reports, with Excel and PDF export.</li>
-              <li>Developed and iterated a healthcare pricing and ROI web application on Azure with a CI/CD pipeline, featuring a three-layer pricing model, an interactive county-level map, scenario save-and-versioning, and one-click PDF proposal generation.</li>
-            </ul>
-            <p style="margin-top:18px"><a class="btn btn-ghost" href="brado.html">More on this work</a></p>
-          </div>
-        </div>
-
-        <div class="tl-item res-entry">
-          <span class="tl-node" aria-hidden="true"></span>
-          <div class="res-when">May 2025 to Jan 2026</div>
-          <div class="res-body">
-            <h3 class="h3">Undergraduate Researcher</h3>
-            <span class="org">Baylor University, Waco TX</span>
-            <ul>
-              <li>Conducted undergraduate research under the URSA Research Grant on statistical model selection and algorithm development for Bayesian networks.</li>
-              <li>Built and tested custom R functions to support new scoring approaches, contributing to an open-source package in preparation for CRAN submission.</li>
-              <li>Mentored peers on coding challenges and project development while communicating technical findings to academic and non-technical audiences.</li>
-              <li>Strengthened skills in statistical programming, version control, and reproducible workflows.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-item res-entry">
-          <span class="tl-node" aria-hidden="true"></span>
-          <div class="res-when">Jan 2025 to Jan 2026</div>
-          <div class="res-body">
-            <h3 class="h3">Production Team Lead</h3>
-            <span class="org">Vertical Ministries, Waco TX</span>
-            <ul>
-              <li>Led a team of 10 volunteers coordinating logistics for the largest on-campus ministry at Baylor, supporting weekly events with over 500 attendees.</li>
-              <li>Trained new members and mentored the team through hands-on technical guidance, fostering a collaborative, results-oriented environment.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-item res-entry">
-          <span class="tl-node" aria-hidden="true"></span>
-          <div class="res-when">May 2025 to Aug 2025</div>
-          <div class="res-body">
-            <h3 class="h3">Sound Engineer Intern</h3>
-            <span class="org">Harris Creek Church, Waco TX</span>
-            <ul>
-              <li>Ran live sound for college, youth, and young adult ministries, holding audio quality in live environments.</li>
-              <li>Assisted with setup and troubleshooting for special events while working closely with staff, volunteers, and ministry leaders.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-rail" aria-hidden="true"><div class="tl-track"></div><div class="tl-progress"></div></div>
-      </div>
-
-      <div class="season-h reveal"><h2>Contract web development</h2></div>
-      <div class="res-entry reveal">
-        <div class="res-when">2025 to Present</div>
-        <div class="res-body">
-          <h3 class="h3">Web Developer (Contract)</h3>
-          <span class="org">Vertical Ministries, Waco TX</span>
-          <ul>
-            <li>Rebuilt the Vertical Ministries website on Subsplash, implementing a full brand kit as reusable CSS design tokens across the homepage, about, giving, and connect pages.</li>
-            <li>Built a scroll-driven mission statement section that lights the full statement from dark to warm gold as the user scrolls, using custom CSS and Roc Grotesk typography.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="res-entry reveal">
-        <div class="res-when">2025</div>
-        <div class="res-body">
-          <h3 class="h3">Web Developer (Contract)</h3>
-          <span class="org">TLPCA, Waco TX</span>
-          <ul>
-            <li>Ongoing management and updates of the organization's WordPress site.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="season-h reveal"><h2>Contract audio engineering</h2></div>
-      <div class="res-entry reveal">
-        <div class="res-when">2022 to Present</div>
-        <div class="res-body">
-          <h3 class="h3">Contract Audio Engineer</h3>
-          <span class="org">Waco, TX</span>
-          <ul>
-            <li>Ran live audio production for churches, conferences, and large campus events, managing everything from stage setup to live mixing and teardown.</li>
-            <li>Delivered sound in fast-paced live environments while coordinating logistics with production teams, volunteers, and event leaders.</li>
-          </ul>
-          <p style="margin-top:18px"><a class="btn btn-ghost" href="sound.html">Full list of credits</a></p>
-        </div>
-      </div>
-
-      <div class="season-h reveal"><h2>Project</h2></div>
-      <div class="res-entry reveal">
-        <div class="res-when">May 2025 to Jan 2026</div>
-        <div class="res-body">
-          <h3 class="h3">Beta-Divergence Model Selection Research</h3>
-          <span class="org">Baylor University, Waco TX</span>
-          <ul>
-            <li>Investigated beta-divergence as an alternative scoring method for Bayesian networks and chain event graphs, expanding the standard KL-divergence approach.</li>
-            <li>Designed custom R functions to implement beta-divergence scoring within the bnlearn framework, validating methods with healthcare and radicalization datasets.</li>
-            <li>Ran simulation sweeps across beta values to measure structural sensitivity and model robustness, presenting findings through data visualization for faculty review.</li>
-          </ul>
-          <p style="margin-top:18px"><a class="btn btn-ghost" href="research.html">Read more about the research</a></p>
-        </div>
-      </div>
-
-      <div class="season-h reveal"><h2>Technical skills</h2></div>
-      <div class="skill-cols reveal">
-        <div class="skill-col">
-          <h3>Programming</h3>
-          <ul>
-            <li>Python</li><li>R</li><li>SQL</li><li>C++</li><li>JavaScript</li><li>HTML</li>
-          </ul>
-        </div>
-        <div class="skill-col">
-          <h3>Tools &amp; platforms</h3>
-          <ul>
-            <li>Git and GitHub</li><li>Azure, Azure DevOps, CI/CD</li><li>Jira</li>
-            <li>scikit-learn, pandas</li><li>YAML, SheetJS</li><li>Quarto</li>
-          </ul>
-        </div>
-        <div class="skill-col">
-          <h3>Methods</h3>
-          <ul>
-            <li>Classification and model selection</li><li>Random forests, logistic regression</li>
-            <li>Bayesian networks</li><li>Association rule mining</li>
-            <li>Simulation and statistical inference</li><li>Data visualization</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="doc reveal" style="margin-top:56px">
-        <div class="doc-label">
-          <span>The one-page version</span>
-          <a href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener">Open PDF</a>
-        </div>
-        <iframe src="assets/roy-cannedy-resume.pdf#toolbar=0&amp;view=FitH" style="height:860px" title="Roy Cannedy résumé" loading="lazy"></iframe>
-      </div>
-    </div>
-  </section>
+<main id="main">
+<div class="wrap">
+<header class="page-head">
+  <h1>Résumé</h1>
+  <p class="lede">Data Science student at Baylor, graduating May 2027, with experience building and shipping machine learning systems and data tools in healthcare technology.</p>
+  <div class="actions"><a class="btn" href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener">Download PDF</a></div>
+</header>
+<section class="block">
+  <h2>Experience</h2>
+  <div><div class="job"><div class="when">May 2026 to Present</div><div><h3>AI Intern</h3><p class="org">Brado AI, St. Louis MO (Remote)</p><ul class="bullets"><li>Built a logistic regression model classifying healthcare providers as evaluators or proceduralists across 15 medical specialties at 77% accuracy, feeding the company's precision navigation routing algorithm.</li><li>Engineered a claims index from a raw 205,000-row cardiology dataset, resolving provider names to National Provider Identifiers, computing monthly CPT and ICD share fractions, and mining 762 ICD-to-CPT association rules with cold-start handling for new providers.</li><li>Trained a random forest routing model (300 trees) that delivered a 23% relative lift in Precision@5 for low-volume procedure codes over the centroid baseline, shipped as production YAML lookup files with hierarchical fallback logic.</li><li>Diagnosed a case-folding bug that was silently duplicating diagnosis code keys and corrected the output to a validated 16,040-entry dataset.</li><li>Designed and shipped a single-file HTML and JavaScript financial reporting tool (SheetJS) converting NetSuite trial balance exports into income statements and balance sheets, verified line for line against production reports, with Excel and PDF export.</li><li>Developed and iterated a healthcare pricing and ROI web application on Azure with a CI/CD pipeline, featuring a three-layer pricing model, an interactive county-level map, scenario save-and-versioning, and one-click PDF proposal generation.</li></ul></div></div><div class="job"><div class="when">May 2025 to Jan 2026</div><div><h3>Undergraduate Researcher</h3><p class="org">Baylor University, Waco TX</p><ul class="bullets"><li>Conducted undergraduate research under the URSA Research Grant on statistical model selection and algorithm development for Bayesian networks.</li><li>Built and tested custom R functions to support new scoring approaches, contributing to an open-source package in preparation for CRAN submission.</li><li>Mentored peers on coding challenges and project development while communicating technical findings to academic and non-technical audiences.</li><li>Strengthened skills in statistical programming, version control, and reproducible workflows.</li></ul></div></div><div class="job"><div class="when">Jan 2025 to Jan 2026</div><div><h3>Production Team Lead</h3><p class="org">Vertical Ministries, Waco TX</p><ul class="bullets"><li>Led a team of 10 volunteers coordinating logistics for the largest on-campus ministry at Baylor, supporting weekly events with over 500 attendees.</li><li>Trained new members and mentored the team through hands-on technical guidance, fostering a collaborative, results-oriented environment.</li></ul></div></div><div class="job"><div class="when">May 2025 to Aug 2025</div><div><h3>Sound Engineer Intern</h3><p class="org">Harris Creek Church, Waco TX</p><ul class="bullets"><li>Ran live sound for college, youth, and young adult ministries, holding audio quality in live environments.</li><li>Assisted with setup and troubleshooting for special events while working closely with staff, volunteers, and ministry leaders.</li></ul></div></div></div>
+</section>
+<section class="block">
+  <h2>Research project</h2>
+  <div><div class="job"><div class="when">May 2025 to Jan 2026</div><div><h3>Beta-Divergence Model Selection Research</h3><p class="org">Baylor University, Waco TX</p><ul class="bullets"><li>Investigated beta-divergence as an alternative scoring method for Bayesian networks and chain event graphs, expanding the standard KL-divergence approach.</li><li>Designed custom R functions to implement beta-divergence scoring within the bnlearn framework, validating methods with healthcare and radicalization datasets.</li><li>Ran simulation sweeps across beta values to measure structural sensitivity and model robustness, presenting findings through data visualization for faculty review.</li></ul></div></div></div>
+</section>
+<section class="block">
+  <h2>Contract work</h2>
+  <div><div class="job"><div class="when">2025 to Present</div><div><h3>Web Developer (Contract)</h3><p class="org">Vertical Ministries, Waco TX</p><ul class="bullets"><li>Rebuilt the Vertical Ministries website on Subsplash, implementing a full brand kit as reusable CSS design tokens across the homepage, about, giving, and connect pages.</li><li>Built a scroll-driven mission statement section that lights the full statement from dark to warm gold as the user scrolls, using custom CSS and Roc Grotesk typography.</li></ul></div></div><div class="job"><div class="when">2025</div><div><h3>Web Developer (Contract)</h3><p class="org">TLPCA, Waco TX</p><ul class="bullets"><li>Ongoing management and updates of the organization's WordPress site.</li></ul></div></div><div class="job"><div class="when">2022 to Present</div><div><h3>Contract Audio Engineer</h3><p class="org">Waco, TX</p><ul class="bullets"><li>Ran live audio production for churches, conferences, and large campus events, managing everything from stage setup to live mixing and teardown.</li><li>Delivered sound in fast-paced live environments while coordinating logistics with production teams, volunteers, and event leaders.</li></ul></div></div></div>
+</section>
+<section class="block">
+  <h2>Education</h2>
+  <div><div class="job"><div class="when">May 2027 (expected)</div><div><h3>B.S. Data Science</h3><p class="org">Baylor University, Waco TX · Minor in Business · GPA 3.58</p><ul class="bullets"><li>Relevant coursework: machine learning, big data, computational methods, cloud computing, databases, algorithms and data structures, linear algebra, probability and statistics, visualization.</li></ul></div></div></div>
+</section>
+<section class="block">
+  <h2>Technical skills</h2>
+  <div><dl class="skills"><dt>Languages</dt><dd>Python, R, SQL, C++, JavaScript, HTML</dd><dt>Tools</dt><dd>Git and GitHub, Azure, Azure DevOps, CI/CD, Jira, scikit-learn, pandas, YAML, SheetJS, Quarto</dd><dt>Methods</dt><dd>Classification, model selection, random forests, logistic regression, Bayesian networks, association rules, simulation, data visualization</dd></dl></div>
+</section>
+</div>
 </main>
 ```
