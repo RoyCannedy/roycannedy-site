@@ -10,14 +10,15 @@ format: html
 <main id="main">
 <section class="hero">
   <div class="wrap hero-text">
-    <h1>I turn raw data into things that ship.</h1>
     <div>
+      <h1>I turn raw data into things that ship.</h1>
       <p class="lede">I'm Roy Cannedy, an AI intern at Brado AI and a Data Science student at Baylor, graduating May 2027. I build models, data tools, and the software around them.</p>
       <div class="actions">
         <a class="btn" href="assets/roy-cannedy-resume.pdf" target="_blank" rel="noopener">Download résumé</a>
         <a class="more" href="brado.html">See my work at Brado</a>
       </div>
     </div>
+    <img src="assets/roy.jpg" alt="Roy Cannedy" width="1200" height="1200" fetchpriority="high">
   </div>
 </section>
 
@@ -81,7 +82,6 @@ format: html
 </section>
 
 <section class="section wrap about">
-  <img src="assets/roy.jpg" alt="Roy Cannedy" width="1200" height="1200" loading="lazy">
   <div>
     <h2>Off the clock, I'm usually behind a mixing console</h2>
     <p>I've run live audio since 2022 for churches, conferences, and campus events around Waco, and led a ten-person production team at Baylor's largest on-campus ministry. I also build websites for organizations.</p>
