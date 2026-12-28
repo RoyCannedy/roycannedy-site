@@ -9,7 +9,7 @@ format: html
 ```{=html}
 <main id="main">
 <div class="wrap">
-<header class="page-head">
+<header class="page-head linen">
   <h1>Scoring a network when the data misbehaves</h1>
   <p class="lede">Bayesian network structure is usually scored with KL divergence, which can be sensitive to outliers when the model is misspecified. I tested beta-divergence as an alternative.</p>
   <div class="facts-line"><span><b>Funding</b> URSA Research Grant</span><span><b>When</b> May 2025 to Jan 2026</span><span><b>Where</b> Baylor University</span></div>

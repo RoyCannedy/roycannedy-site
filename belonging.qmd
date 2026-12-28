@@ -9,7 +9,7 @@ format: html
 ```{=html}
 <main id="main">
 <div class="wrap">
-<header class="page-head">
+<header class="page-head teal">
   <h1>Data you can stand inside</h1>
   <p class="lede">Belonging is a data and fiber art project by Baylor students from Data Science, Theatre Arts, and Art and Art History. It makes space for dialogue about immigration and detention, and holds vigil for who and what has been lost in Waco.</p>
   <div class="facts-line"><span><b>Role</b> Design team, one of seventeen</span><span><b>When</b> Spring 2026</span></div>

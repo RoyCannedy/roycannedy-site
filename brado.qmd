@@ -9,7 +9,7 @@ format: html
 ```{=html}
 <main id="main">
 <div class="wrap">
-<header class="page-head">
+<header class="page-head rust">
   <h1>Models and tools for healthcare routing</h1>
   <p class="lede">Brado AI builds precision navigation and provider routing for healthcare. I work on the models behind that routing, and on internal tools.</p>
   <div class="facts-line"><span><b>Role</b> AI Intern</span><span><b>Since</b> May 2026</span><span><b>Where</b> St. Louis, remote</span></div>

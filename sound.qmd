@@ -9,7 +9,7 @@ format: html
 ```{=html}
 <main id="main">
 <div class="wrap">
-<header class="page-head">
+<header class="page-head night">
   <h1>Live sound, from load-in to load-out</h1>
   <p class="lede">Contract audio engineering for churches, conferences, and campus events around Waco since 2022: stage setup, live mixing, and teardown.</p>
   <div class="actions"><a class="btn" href="mailto:roygcannedy@gmail.com">Email me about an event</a></div>
@@ -21,7 +21,7 @@ format: html
 </section>
 <div class="fig-match"><figure class="fig"><button class="zoom" type="button"><img src="assets/sound/campfire-set.jpg" alt="A person kneeling at a small mixer in a road case, facing a singer, guitarist and keyboard player under string lights" loading="lazy" width="724" height="1086"></button><figcaption>Mixing from the floor, a few feet from the band.</figcaption></figure><figure class="fig"><button class="zoom" type="button"><img src="assets/sound/console.jpg" alt="A digital mixing console lit violet in a dark room, with stage lights and a red screen beyond it" loading="lazy" width="640" height="640"></button><figcaption>A digital console at front of house.</figcaption></figure></div>
 <section class="block">
-  <h2>Leading a production team</h2>
+  <h2 class="rust">Leading a production team</h2>
   <div><p>From January 2025 to January 2026 I led a ten-person volunteer production team at Vertical Ministries, the largest on-campus ministry at Baylor, supporting weekly events with over 500 attendees. That included training new members and running logistics.</p></div>
 </section>
 </div>

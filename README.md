@@ -12,12 +12,13 @@ research, web development, and live sound production.
 
 ## Design
 
-"Signal": one typeface (Archivo, self-hosted), warm near-black, one amber accent. Amber marks
-data, live controls, and links. `styles.css` holds the whole system and `js/main.js` the interactive parts:
+"Patchwork": every page is a quilt of flat color patches with stitched edges, in colors from the
+Belonging triptych. One typeface, Bricolage Grotesque, self-hosted. `styles.css` holds the system:
 
-- Home timeline: set each `.clip` with `data-from` and `data-to` (leave `data-to` off for ongoing work)
-- Beta sweep: arc directions transcribed from the research poster
-- Belonging player: a one-minute excerpt of the sonification
+- Home: `.quilt` with `.patch` tiles, sized with `.c4` to `.c8` out of 12 columns
+- Inner pages: `.page-head` plus `.block` sections; heading patch colors cycle automatically
+- `.block > .full` is the dark patch for charts, photos and controls
+- `js/main.js`: menu, résumé timeline (`data-from`, `data-to` on each `.clip`), beta sweep, audio player, lightbox
 
 ## Editing
 

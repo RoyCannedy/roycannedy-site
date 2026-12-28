@@ -9,7 +9,7 @@ format: html
 ```{=html}
 <main id="main">
 <div class="wrap">
-<header class="page-head">
+<header class="page-head rust">
   <h1>Websites a team can run without me</h1>
   <p class="lede">I build and maintain sites for organizations, with clear navigation and content that non-technical people can update.</p>
   <div class="actions"><a class="btn" href="mailto:roycannedywebdev@gmail.com">Email me about web work</a></div>
